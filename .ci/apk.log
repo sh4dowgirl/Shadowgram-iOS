@@ -70,10 +70,10 @@ or from Android Studio, click: `Refactor` > `Migrate BuildConfig to Gradle Build
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
 
-BUILD SUCCESSFUL in 18s
+BUILD SUCCESSFUL in 21s
 43 actionable tasks: 22 executed, 21 from cache
 == APK: app/build/outputs/apk/debug/app-debug.apk
--rw-r--r-- 1 runner runner 33090629 Dec  1 05:19 app/build/outputs/apk/debug/app-debug.apk
+-rw-r--r-- 1 runner runner 33090529 Dec  1 05:43 app/build/outputs/apk/debug/app-debug.apk
  44710012  1981-01-01 01:01   classes.dex
    218304  1981-01-01 01:01   classes10.dex
     20176  1981-01-01 01:01   classes11.dex
