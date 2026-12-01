@@ -315,6 +315,7 @@ class Strings(private val russian: Boolean) {
         "В просмотре исчезающего фото или видео появляется кнопка, которая пересылает его как обычное медиа.",
         "While viewing a self-destructing photo or video, a button forwards it as regular media.",
     )
+    val chatListSortHeader: String get() = t("Сортировка списка чатов", "Chat List Sorting")
     val chatListUnreadSort: String get() = t("Сортировка непрочитанных", "Unread Sorting")
     val chatListUnreadSortFooter: String get() = t(
         "Добавляет кнопку сортировки в шапку списка чатов: непрочитанные можно показывать сначала новые или сначала старые.",

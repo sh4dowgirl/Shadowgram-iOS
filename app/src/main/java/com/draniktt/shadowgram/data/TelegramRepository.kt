@@ -30,6 +30,7 @@ import com.draniktt.shadowgram.td.string
 import com.draniktt.shadowgram.td.stringOr
 import com.draniktt.shadowgram.td.tdRequest
 import com.draniktt.shadowgram.td.type
+import kotlinx.serialization.json.contentOrNull
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
