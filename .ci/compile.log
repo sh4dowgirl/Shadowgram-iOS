@@ -70,5 +70,5 @@ or from Android Studio, click: `Refactor` > `Migrate BuildConfig to Gradle Build
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
 
-BUILD SUCCESSFUL in 15s
+BUILD SUCCESSFUL in 20s
 43 actionable tasks: 22 executed, 21 from cache
