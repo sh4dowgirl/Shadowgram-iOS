@@ -148,14 +148,24 @@ for ABI in "${ABIS[@]}"; do
     -DCMAKE_INSTALL_PREFIX="$INSTALL_DIR"
 
   cmake --build "$BUILD_DIR" --target tdjson -j "$CPU_COUNT"
+  cmake --install "$BUILD_DIR" >/dev/null
+
+  TDJSON_SO="$INSTALL_DIR/lib/libtdjson.so"
+  if [[ ! -f "$TDJSON_SO" ]]; then
+    TDJSON_SO="$(find "$BUILD_DIR" -name 'libtdjson.so' -type f -print -quit)"
+  fi
+  if [[ -z "$TDJSON_SO" || ! -f "$TDJSON_SO" ]]; then
+    echo "libtdjson.so was not produced by the build" >&2
+    exit 1
+  fi
 
   JNI_DIR="$ROOT_DIR/app/src/main/jniLibs/$ABI"
   mkdir -p "$JNI_DIR"
   # The unstripped library is several hundred megabytes, so strip it.
   STRIP="$NDK/toolchains/llvm/prebuilt/$HOST_TAG/bin/llvm-strip"
-  "$STRIP" --strip-debug --strip-unneeded "$BUILD_DIR/td/libtdjson.so" \
+  "$STRIP" --strip-debug --strip-unneeded "$TDJSON_SO" \
     -o "$JNI_DIR/libtdjson.so" 2>/dev/null \
-    || cp "$BUILD_DIR/td/libtdjson.so" "$JNI_DIR/libtdjson.so"
+    || cp "$TDJSON_SO" "$JNI_DIR/libtdjson.so"
   cp "$NDK/toolchains/llvm/prebuilt/$HOST_TAG/sysroot/usr/lib/$ARCH/libc++_shared.so" \
     "$JNI_DIR/libc++_shared.so"
   ls -la "$JNI_DIR"
