@@ -172,6 +172,23 @@ jobs:
           chmod +x gradlew
           ./gradlew --no-daemon assembleDebug --stacktrace 2>&1 | tee "$RUNNER_TEMP/apk.log"
 
+      - name: Verify APK
+        run: |
+          set -o pipefail
+          APK="$(ls app/build/outputs/apk/debug/*.apk | head -1)"
+          MISSING=""
+          {
+            echo "== APK: $APK"
+            ls -la "$APK"
+            unzip -l "$APK" | grep -E 'lib/|classes[0-9]*\.dex|resources.arsc' || true
+            for so in "lib/$ABI/libtdjson.so" "lib/$ABI/libshadowgram_td.so" "lib/$ABI/libc++_shared.so"; do
+              if unzip -l "$APK" | grep -q " $so$"; then echo "OK   $so"; else echo "MISSING $so"; MISSING=1; fi
+            done
+            AAPT2="$(ls "$ANDROID_HOME"/build-tools/*/aapt2 2>/dev/null | tail -1 || true)"
+            if [ -n "$AAPT2" ]; then "$AAPT2" dump badging "$APK" | head -25 || true; fi
+          } 2>&1 | tee -a "$RUNNER_TEMP/apk.log"
+          if [ -n "$MISSING" ]; then echo "APK is missing native libraries"; exit 1; fi
+
       - name: Publish log
         if: always()
         run: bash .github/scripts/publish-log.sh "$RUNNER_TEMP/apk.log" apk
@@ -183,3 +200,39 @@ jobs:
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
           retention-days: 30
+
+  release:
+    name: Publish APK release
+    needs: apk
+    if: startsWith(github.ref, 'refs/heads/arena/') || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Resolve ABI
+        run: echo "ABI=${ABI:-arm64-v8a}" >> "$GITHUB_ENV"
+
+      - name: Fetch APK
+        uses: actions/download-artifact@v4
+        with:
+          name: shadowgram-${{ env.ABI }}
+          path: dist
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          ls -la dist
+          APK="$(ls dist/*.apk | head -1)"
+          TARGET="dist/shadowgram-$ABI-debug.apk"
+          mv "$APK" "$TARGET"
+          TAG="apk-latest"
+          if ! gh release view "$TAG" --repo "$REPO" >/dev/null 2>&1; then
+            gh release create "$TAG" --repo "$REPO" \
+              --title "Готовый APK Shadowgram" \
+              --notes "Собрано автоматически из коммита $SHA. Внутри TDLib и libc++_shared для ABI $ABI. Скачайте APK на телефон и откройте для установки."
+          fi
+          gh release upload "$TAG" "$TARGET" --clobber --repo "$REPO"
+          echo "https://github.com/$REPO/releases/tag/$TAG"

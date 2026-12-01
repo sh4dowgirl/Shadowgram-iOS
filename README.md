@@ -46,7 +46,23 @@
 
 ## Сборка
 
-### 1. Требования
+### Способ 0 (самый простой): готовый APK из GitHub Actions
+
+Ничего устанавливать не нужно — APK собирается в облаке:
+
+1. Готовый файл лежит в [Releases](https://github.com/DranikTT/Shadowgram-Android/releases/tag/apk-latest)
+   как `shadowgram-arm64-v8a-debug.apk` (плюс копия в артефактах последней сборки).
+   Сборка запускается автоматически на каждый push в ветку `arena/**`, а кнопка
+   **Run workflow** в [Actions → Build APK](https://github.com/DranikTT/Shadowgram-Android/actions/workflows/build-apk.yml)
+   появится после мержа ветки в `master` — GitHub показывает ручной запуск только для ветки по умолчанию.
+2. Скачать на телефон и открыть — Android предложит установить (разрешить установку
+   из неизвестных источников для браузера).
+
+Workflow делает четыре шага: проверка компиляции Kotlin → сборка TDLib (OpenSSL + tdjson)
+→ упаковка и проверка APK → публикация в Releases. Логи каждой сборки лежат в `.ci/` этой ветки, поэтому ошибки
+видны без доступа к веб-интерфейсу Actions.
+
+### 1. Требования (локальная сборка)
 
 * Android Studio Ladybug+ / JDK 17 / Android SDK 35 / NDK r27 (нужен для JNI-шима)
 * CMake 3.22+
@@ -58,8 +74,9 @@
 ANDROID_NDK=$HOME/Android/Sdk/ndk/27.0.12077973 ./scripts/build-tdlib.sh arm64-v8a
 ```
 
-Скрипт клонирует TDLib на закреплённый коммит
-`b29c8c09a51ca05c7e74b075be5a275c597a0e32`, собирает `tdjson` и кладёт
+Скрипт собирает OpenSSL для Android, затем клонирует TDLib на закреплённый коммит
+`b29c8c09a51ca05c7e74b075be5a275c597a0e32`, генерирует исходники нативной сборкой,
+собирает `tdjson` и кладёт
 `libtdjson.so` + `libc++_shared.so` в `app/src/main/jniLibs/<abi>/`.
 Без них APK соберётся и запустится, но покажет экран «TDLib не собрана» —
 так сборка проекта не зависит от многочасовой компиляции библиотеки.
