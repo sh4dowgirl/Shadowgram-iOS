@@ -159,11 +159,14 @@ for ABI in "${ABIS[@]}"; do
 
   JNI_DIR="$ROOT_DIR/app/src/main/jniLibs/$ABI"
   mkdir -p "$JNI_DIR"
-  # The unstripped library is several hundred megabytes, so strip it.
+  cp "$TDJSON_SO" "$JNI_DIR/libtdjson.so"
+
+  # The NDK compiles with -g even in Release, so drop the debug sections. They
+  # are never needed at run time; skipping this makes the APK twice as big.
   STRIP="$NDK/toolchains/llvm/prebuilt/$HOST_TAG/bin/llvm-strip"
-  "$STRIP" --strip-debug --strip-unneeded "$TDJSON_SO" \
-    -o "$JNI_DIR/libtdjson.so" 2>/dev/null \
-    || cp "$TDJSON_SO" "$JNI_DIR/libtdjson.so"
+  if [[ -x "$STRIP" ]]; then
+    "$STRIP" --strip-debug "$JNI_DIR/libtdjson.so" || echo "warning: could not strip libtdjson.so"
+  fi
   cp "$NDK/toolchains/llvm/prebuilt/$HOST_TAG/sysroot/usr/lib/$ARCH/libc++_shared.so" \
     "$JNI_DIR/libc++_shared.so"
   ls -la "$JNI_DIR"

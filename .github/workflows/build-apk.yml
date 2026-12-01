@@ -7,7 +7,6 @@ name: Build APK
 on:
   push:
     branches: ["arena/**", master]
-  pull_request:
   workflow_dispatch:
     inputs:
       abi:
