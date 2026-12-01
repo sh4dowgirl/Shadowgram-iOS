@@ -148,12 +148,10 @@ for ABI in "${ABIS[@]}"; do
     -DCMAKE_INSTALL_PREFIX="$INSTALL_DIR"
 
   cmake --build "$BUILD_DIR" --target tdjson -j "$CPU_COUNT"
-  cmake --install "$BUILD_DIR" >/dev/null
 
-  TDJSON_SO="$INSTALL_DIR/lib/libtdjson.so"
-  if [[ ! -f "$TDJSON_SO" ]]; then
-    TDJSON_SO="$(find "$BUILD_DIR" -name 'libtdjson.so' -type f -print -quit)"
-  fi
+  # Only the tdjson target was built, so "cmake --install" would fail on the
+  # missing static library — pick the shared object straight from the build tree.
+  TDJSON_SO="$(find "$BUILD_DIR" -name 'libtdjson.so' -type f -print -quit)"
   if [[ -z "$TDJSON_SO" || ! -f "$TDJSON_SO" ]]; then
     echo "libtdjson.so was not produced by the build" >&2
     exit 1
