@@ -133,7 +133,10 @@ fun AuthScreen(graph: AppGraph, authState: AuthState) {
 
     Box(Modifier.fillMaxSize()) {
         when (authState) {
-            AuthState.Booting, AuthState.WaitTdlibParameters -> LoadingScreen(strings.connectionConnecting)
+            AuthState.Booting, AuthState.WaitTdlibParameters -> LoadingScreen(
+                text = strings.connectionConnecting,
+                details = error,
+            )
 
             AuthState.WaitPhoneNumber -> AuthForm(
                 title = strings.phoneTitle,

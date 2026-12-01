@@ -2,10 +2,9 @@ package com.draniktt.shadowgram.td
 
 import android.util.Log
 import kotlinx.coroutines.CompletableDeferred
-import kotlinx.coroutines.channels.BufferOverflow
-import kotlinx.coroutines.flow.MutableSharedFlow
-import kotlinx.coroutines.flow.SharedFlow
-import kotlinx.coroutines.flow.asSharedFlow
+import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.receiveAsFlow
 import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.buildJsonObject
@@ -30,11 +29,15 @@ class TdClient {
     private val requestCounter = AtomicLong()
     private val pending = ConcurrentHashMap<String, CompletableDeferred<JsonObject>>()
 
-    private val _updates = MutableSharedFlow<JsonObject>(
-        extraBufferCapacity = 2048,
-        onBufferOverflow = BufferOverflow.DROP_OLDEST,
-    )
-    val updates: SharedFlow<JsonObject> = _updates.asSharedFlow()
+    /**
+     * Updates are buffered in a [Channel] and not in a replay-less SharedFlow:
+     * TDLib pushes the very first `updateAuthorizationState` immediately after
+     * the client is created, usually before the repository starts collecting.
+     * A SharedFlow would silently drop it and the app would sit on the
+     * "Connecting…" screen forever.
+     */
+    private val updateChannel = Channel<JsonObject>(capacity = 4096)
+    val updates: Flow<JsonObject> = updateChannel.receiveAsFlow()
 
     @Volatile
     private var closed = false
@@ -86,6 +89,7 @@ class TdClient {
         runCatching { receiveThread.join(1500) }
         pending.values.forEach { it.cancel() }
         pending.clear()
+        updateChannel.close()
         runCatching { bridge.nativeDestroy(handle) }
     }
 
@@ -102,8 +106,8 @@ class TdClient {
             val extra = json.string("@extra")
             if (extra != null) {
                 pending.remove(extra)?.complete(json)
-            } else {
-                _updates.tryEmit(json)
+            } else if (updateChannel.trySend(json).isFailure) {
+                Log.w(TAG, "update ${json.type()} dropped: the buffer is full")
             }
         }
     }

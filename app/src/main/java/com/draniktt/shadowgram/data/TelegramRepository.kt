@@ -34,6 +34,7 @@ import kotlinx.serialization.json.contentOrNull
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -112,6 +113,9 @@ class TelegramRepository(
     /** Ids deleted from this device: they must really disappear, unlike messages deleted by others. */
     private val ownDeletions = mutableSetOf<Long>()
 
+    /** `setTdlibParameters` is accepted by TDLib only once per client. */
+    private var tdlibParametersSent = false
+
     val chatList: StateFlow<List<ChatSummary>> =
         combine(_chats, settings.values) { chats, values -> sortChats(chats.values, values, groups = false) }
             .stateIn(scope, SharingStarted.Eagerly, emptyList())
@@ -135,11 +139,59 @@ class TelegramRepository(
                             .onFailure { Log.e(TAG, "update ${update.type()} failed", it) }
                     }
                 }
-                _auth.value = AuthState.WaitTdlibParameters
+                _auth.value = AuthState.Booting
+                startAuthorizationWatchdog()
             } catch (throwable: Throwable) {
                 _auth.value = AuthState.Failed(throwable.message ?: "TDLib is not available")
             }
         }
+    }
+
+    /**
+     * TDLib reports its first authorization state as an update, and updates can
+     * be lost (the client starts before the collector subscribes, a client is
+     * recreated, `setTdlibParameters` is refused). Asking for the state
+     * explicitly makes a stuck "Connecting…" screen impossible: either the state
+     * machine moves on, or the user is shown the real TDLib error.
+     */
+    private fun startAuthorizationWatchdog() {
+        scope.launch {
+            var slowPhase = false
+            repeat(80) { attempt ->
+                val state = _auth.value
+                val waiting = state is AuthState.Booting ||
+                    state is AuthState.WaitTdlibParameters ||
+                    state is AuthState.Failed
+                if (!waiting) return@launch
+                if (state is AuthState.WaitTdlibParameters && tdlibParametersSent) {
+                    delay(1_500)
+                    return@repeat
+                }
+                runCatching { send(tdRequest("getAuthorizationState")) }
+                    .onSuccess { json ->
+                        runCatching { handleAuthorizationState(json) }
+                            .onFailure { reportAuthorizationFailure(it) }
+                    }
+                    .onFailure { reportAuthorizationFailure(it) }
+                if (!slowPhase && attempt >= 12) {
+                    slowPhase = true
+                    // Tell the user why nothing happens, but keep trying: a slow
+                    // first start (cold file database) recovers on its own.
+                    val current = _auth.value
+                    if (current is AuthState.Booting || current is AuthState.WaitTdlibParameters) {
+                        _auth.value = AuthState.Failed(
+                            _error.value ?: "TDLib не отвечает: состояние авторизации не получено",
+                        )
+                    }
+                }
+                delay(if (slowPhase) 5_000 else 700)
+            }
+        }
+    }
+
+    private fun reportAuthorizationFailure(error: Throwable) {
+        Log.e(TAG, "authorization failed", error)
+        _error.value = error.message ?: error.javaClass.simpleName
     }
 
     fun destroy() {
@@ -606,6 +658,10 @@ class TelegramRepository(
         when (state.type()) {
             "authorizationStateWaitTdlibParameters" -> {
                 _auth.value = AuthState.WaitTdlibParameters
+                if (tdlibParametersSent) return
+                rootDir.mkdirs()
+                File(rootDir, "account-$accountId/db").mkdirs()
+                File(rootDir, "account-$accountId/files").mkdirs()
                 send(
                     tdRequest("setTdlibParameters") {
                         put("use_test_dc", false)
@@ -624,6 +680,7 @@ class TelegramRepository(
                         put("application_version", BuildConfig.VERSION_NAME)
                     },
                 )
+                tdlibParametersSent = true
             }
 
             "authorizationStateWaitPhoneNumber" -> _auth.value = AuthState.WaitPhoneNumber

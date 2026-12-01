@@ -371,12 +371,16 @@ fun InfoScreen(title: String, message: String, actionLabel: String? = null, onAc
 }
 
 @Composable
-fun LoadingScreen(text: String) {
+fun LoadingScreen(text: String, details: String? = null) {
     Box(Modifier.fillMaxWidth().padding(40.dp), contentAlignment = Alignment.Center) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             CircularProgressIndicator(color = TgTheme.colors.accent, strokeWidth = 2.dp)
             Spacer(Modifier.height(12.dp))
             Text(text, color = TgTheme.colors.textSecondary, fontSize = 14.sp)
+            if (!details.isNullOrBlank()) {
+                Spacer(Modifier.height(8.dp))
+                Text(details, color = TgTheme.colors.destructive, fontSize = 12.sp)
+            }
         }
     }
 }
