@@ -70,25 +70,25 @@ or from Android Studio, click: `Refactor` > `Migrate BuildConfig to Gradle Build
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
 
-BUILD SUCCESSFUL in 21s
+BUILD SUCCESSFUL in 18s
 43 actionable tasks: 22 executed, 21 from cache
 == APK: app/build/outputs/apk/debug/app-debug.apk
--rw-r--r-- 1 runner runner 33090529 Dec  1 05:43 app/build/outputs/apk/debug/app-debug.apk
+-rw-r--r-- 1 runner runner 33093161 Dec  1 06:08 app/build/outputs/apk/debug/app-debug.apk
  44710012  1981-01-01 01:01   classes.dex
    218304  1981-01-01 01:01   classes10.dex
     20176  1981-01-01 01:01   classes11.dex
     39436  1981-01-01 01:01   classes12.dex
-   205672  1981-01-01 01:01   classes13.dex
+   211412  1981-01-01 01:01   classes13.dex
  12912204  1981-01-01 01:01   classes14.dex
    447536  1981-01-01 01:01   classes15.dex
     39392  1981-01-01 01:01   classes2.dex
     87720  1981-01-01 01:01   classes3.dex
     89304  1981-01-01 01:01   classes4.dex
-    98796  1981-01-01 01:01   classes5.dex
+    99572  1981-01-01 01:01   classes5.dex
     97488  1981-01-01 01:01   classes6.dex
     25404  1981-01-01 01:01   classes7.dex
    116652  1981-01-01 01:01   classes8.dex
-   145128  1981-01-01 01:01   classes9.dex
+   145176  1981-01-01 01:01   classes9.dex
     10096  1981-01-01 01:01   lib/arm64-v8a/libandroidx.graphics.path.so
   1292896  1981-01-01 01:01   lib/arm64-v8a/libc++_shared.so
      7112  1981-01-01 01:01   lib/arm64-v8a/libdatastore_shared_counter.so
@@ -106,7 +106,7 @@ BUILD SUCCESSFUL in 21s
 OK   lib/arm64-v8a/libtdjson.so
 OK   lib/arm64-v8a/libshadowgram_td.so
 OK   lib/arm64-v8a/libc++_shared.so
-package: name='com.draniktt.shadowgram' versionCode='1' versionName='1.0.0' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+package: name='com.draniktt.shadowgram' versionCode='2' versionName='1.0.1' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
 minSdkVersion:'24'
 targetSdkVersion:'35'
 uses-permission: name='android.permission.INTERNET'
