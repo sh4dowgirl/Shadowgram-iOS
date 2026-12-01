@@ -3,17 +3,23 @@
 # Builds TDLib (the JSON client library) for Android and copies the resulting
 # shared objects into app/src/main/jniLibs/<abi>/.
 #
-# Requirements: git, cmake >= 3.22, ninja or make, Android NDK r27, ~40 GB of
+# TDLib needs OpenSSL, so this script builds OpenSSL for the same ABI first
+# (unless OPENSSL_ROOT_DIR already points at a ready-made Android build).
+#
+# Requirements: git, cmake >= 3.22, ninja, perl, Android NDK r27, ~40 GB of
 # free disk space and 1-3 hours per ABI on a laptop.
 #
 #   ANDROID_NDK=/path/to/ndk ./scripts/build-tdlib.sh
 #   ./scripts/build-tdlib.sh arm64-v8a            # single ABI, much faster
+#   OPENSSL_ROOT_DIR=/path/to/openssl ./scripts/build-tdlib.sh arm64-v8a
 #
 set -euo pipefail
 
 # Pinned TDLib revision: the JSON field set used by TelegramRepository.kt was
 # taken from this exact commit, so keep the two in sync when bumping it.
 TD_COMMIT="b29c8c09a51ca05c7e74b075be5a275c597a0e32"
+# Pinned OpenSSL revision (TDLib links against libssl/libcrypto).
+OPENSSL_TAG="openssl-3.5.9"
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 NDK="${ANDROID_NDK:-${ANDROID_NDK_HOME:-}}"
@@ -26,6 +32,7 @@ HOST_TAG="linux-x86_64"
 case "$(uname -s)" in
   Darwin) HOST_TAG="darwin-x86_64" ;;
 esac
+CPU_COUNT="$(nproc 2>/dev/null || sysctl -n hw.ncpu 2>/dev/null || echo 4)"
 
 if [[ $# -gt 0 ]]; then
   ABIS=("$@")
@@ -51,11 +58,62 @@ abi_arch() {
   esac
 }
 
+# OpenSSL "./Configure" target name for the ABI.
+openssl_target() {
+  case "$1" in
+    arm64-v8a) echo "android-arm64" ;;
+    armeabi-v7a) echo "android-arm" ;;
+    x86_64) echo "android-x86_64" ;;
+    *) echo "Unsupported ABI: $1" >&2; exit 1 ;;
+  esac
+}
+
+build_openssl() {
+  local abi="$1"
+  local ssl_dir="$WORK_DIR/openssl-$abi"
+  local target build_dir
+  target="$(openssl_target "$abi")"
+
+  if [[ -f "$ssl_dir/lib/libcrypto.a" && -f "$ssl_dir/lib/libssl.a" ]]; then
+    echo "==> OpenSSL for $abi is already built: $ssl_dir"
+    return
+  fi
+
+  if [[ ! -d "$WORK_DIR/openssl/.git" ]]; then
+    git clone --depth 1 --branch "$OPENSSL_TAG" https://github.com/openssl/openssl "$WORK_DIR/openssl"
+  fi
+
+  build_dir="$WORK_DIR/openssl-build-$abi"
+  mkdir -p "$build_dir"
+  echo "==> Building OpenSSL ($target) for $abi"
+
+  (
+    cd "$build_dir"
+    ANDROID_NDK_ROOT="$NDK" PATH="$NDK/toolchains/llvm/prebuilt/$HOST_TAG/bin:$PATH" \
+      "$WORK_DIR/openssl/Configure" "$target" \
+        -D__ANDROID_API__=24 \
+        no-shared no-tests no-ui-console \
+        --prefix="$ssl_dir" --openssldir="$ssl_dir/ssl"
+  ) >"$WORK_DIR/openssl-configure-$abi.log" 2>&1 \
+    || { tail -30 "$WORK_DIR/openssl-configure-$abi.log"; exit 1; }
+
+  make -C "$build_dir" -j "$CPU_COUNT" >"$WORK_DIR/openssl-make-$abi.log" 2>&1 \
+    || { tail -40 "$WORK_DIR/openssl-make-$abi.log"; exit 1; }
+  make -C "$build_dir" install_sw >/dev/null
+
+  echo "==> OpenSSL for $abi installed into $ssl_dir"
+}
+
 for ABI in "${ABIS[@]}"; do
   ARCH="$(abi_arch "$ABI")"
+  SSL_DIR="${OPENSSL_ROOT_DIR:-$WORK_DIR/openssl-$ABI}"
+  if [[ -z "${OPENSSL_ROOT_DIR:-}" ]]; then
+    build_openssl "$ABI"
+  fi
+
   BUILD_DIR="$WORK_DIR/build-$ABI"
   INSTALL_DIR="$WORK_DIR/install-$ABI"
-  echo "==> Building TDLib for $ABI"
+  echo "==> Building TDLib for $ABI (OpenSSL: $SSL_DIR)"
 
   cmake -S "$WORK_DIR/td" -B "$BUILD_DIR" -G Ninja \
     -DCMAKE_BUILD_TYPE=Release \
@@ -64,9 +122,13 @@ for ABI in "${ABIS[@]}"; do
     -DANDROID_PLATFORM=android-24 \
     -DANDROID_STL=c++_shared \
     -DTD_ENABLE_LTO=OFF \
+    -DOPENSSL_ROOT_DIR="$SSL_DIR" \
+    -DOPENSSL_INCLUDE_DIR="$SSL_DIR/include" \
+    -DOPENSSL_CRYPTO_LIBRARY="$SSL_DIR/lib/libcrypto.a" \
+    -DOPENSSL_SSL_LIBRARY="$SSL_DIR/lib/libssl.a" \
     -DCMAKE_INSTALL_PREFIX="$INSTALL_DIR"
 
-  cmake --build "$BUILD_DIR" --target tdjson -j "$(nproc 2>/dev/null || sysctl -n hw.ncpu)"
+  cmake --build "$BUILD_DIR" --target tdjson -j "$CPU_COUNT"
   cmake --install "$BUILD_DIR"
 
   JNI_DIR="$ROOT_DIR/app/src/main/jniLibs/$ABI"
