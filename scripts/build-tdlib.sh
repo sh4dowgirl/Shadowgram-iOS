@@ -55,6 +55,19 @@ fi
 git -C "$WORK_DIR/td" fetch --all --tags
 git -C "$WORK_DIR/td" checkout --force "$TD_COMMIT"
 
+# TDLib does not commit its generated sources, and the generators cannot run
+# while cross-compiling — build them once with the host compiler first (the
+# same trick as TDLib's own example/android/build-tdlib.sh).
+if [[ ! -f "$WORK_DIR/td/tdutils/generate/auto/mime_type_to_extension.cpp" ]]; then
+  echo "==> Generating TDLib source files (native build)"
+  cmake -S "$WORK_DIR/td" -B "$WORK_DIR/build-native" \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DTD_GENERATE_SOURCE_FILES=ON >"$WORK_DIR/native-configure.log" 2>&1 \
+    || { tail -40 "$WORK_DIR/native-configure.log"; exit 1; }
+  cmake --build "$WORK_DIR/build-native" -j "$CPU_COUNT" >"$WORK_DIR/native-build.log" 2>&1 \
+    || { tail -60 "$WORK_DIR/native-build.log"; exit 1; }
+fi
+
 abi_arch() {
   case "$1" in
     arm64-v8a) echo "aarch64-linux-android" ;;
@@ -127,6 +140,7 @@ for ABI in "${ABIS[@]}"; do
     -DANDROID_PLATFORM=android-24 \
     -DANDROID_STL=c++_shared \
     -DTD_ENABLE_LTO=OFF \
+    -DTD_ENABLE_PCH=ON \
     -DOPENSSL_ROOT_DIR="$SSL_DIR" \
     -DOPENSSL_INCLUDE_DIR="$SSL_DIR/include" \
     -DOPENSSL_CRYPTO_LIBRARY="$SSL_DIR/lib/libcrypto.a" \
@@ -134,13 +148,17 @@ for ABI in "${ABIS[@]}"; do
     -DCMAKE_INSTALL_PREFIX="$INSTALL_DIR"
 
   cmake --build "$BUILD_DIR" --target tdjson -j "$CPU_COUNT"
-  cmake --install "$BUILD_DIR"
 
   JNI_DIR="$ROOT_DIR/app/src/main/jniLibs/$ABI"
   mkdir -p "$JNI_DIR"
-  cp "$INSTALL_DIR/lib/libtdjson.so" "$JNI_DIR/libtdjson.so"
+  # The unstripped library is several hundred megabytes, so strip it.
+  STRIP="$NDK/toolchains/llvm/prebuilt/$HOST_TAG/bin/llvm-strip"
+  "$STRIP" --strip-debug --strip-unneeded "$BUILD_DIR/td/libtdjson.so" \
+    -o "$JNI_DIR/libtdjson.so" 2>/dev/null \
+    || cp "$BUILD_DIR/td/libtdjson.so" "$JNI_DIR/libtdjson.so"
   cp "$NDK/toolchains/llvm/prebuilt/$HOST_TAG/sysroot/usr/lib/$ARCH/libc++_shared.so" \
     "$JNI_DIR/libc++_shared.so"
+  ls -la "$JNI_DIR"
   echo "==> $ABI done: $JNI_DIR"
 done
 
