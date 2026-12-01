@@ -24,6 +24,7 @@ val tdApiHash: String = configValue("td.api_hash", "TD_API_HASH")
 android {
     namespace = "com.draniktt.shadowgram"
     compileSdk = 35
+    ndkVersion = "27.0.12077973"
 
     defaultConfig {
         applicationId = "com.draniktt.shadowgram"
@@ -48,6 +49,7 @@ android {
     externalNativeBuild {
         cmake {
             path = file("src/main/cpp/CMakeLists.txt")
+            version = "3.22.1"
         }
     }
 

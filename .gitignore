@@ -16,3 +16,6 @@ app/src/main/jniLibs/**/*.so
 
 # TDLib runtime data of a debug run
 /app/src/main/assets/tdlib/
+
+# CI build logs committed by the workflow itself
+.ci/
