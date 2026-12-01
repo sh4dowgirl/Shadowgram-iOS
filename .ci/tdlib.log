@@ -1,0 +1,1799 @@
+Cloning into '/home/runner/work/_temp/tdlib-build/td'...
+Updating files:   0% (1/1710)Updating files:   1% (18/1710)Updating files:   2% (35/1710)Updating files:   3% (52/1710)Updating files:   4% (69/1710)Updating files:   5% (86/1710)Updating files:   6% (103/1710)Updating files:   7% (120/1710)Updating files:   8% (137/1710)Updating files:   9% (154/1710)Updating files:  10% (171/1710)Updating files:  11% (189/1710)Updating files:  12% (206/1710)Updating files:  13% (223/1710)Updating files:  14% (240/1710)Updating files:  15% (257/1710)Updating files:  16% (274/1710)Updating files:  17% (291/1710)Updating files:  18% (308/1710)Updating files:  19% (325/1710)Updating files:  20% (342/1710)Updating files:  21% (360/1710)Updating files:  22% (377/1710)Updating files:  23% (394/1710)Updating files:  24% (411/1710)Updating files:  25% (428/1710)Updating files:  26% (445/1710)Updating files:  27% (462/1710)Updating files:  28% (479/1710)Updating files:  29% (496/1710)Updating files:  30% (513/1710)Updating files:  31% (531/1710)Updating files:  32% (548/1710)Updating files:  33% (565/1710)Updating files:  34% (582/1710)Updating files:  35% (599/1710)Updating files:  36% (616/1710)Updating files:  37% (633/1710)Updating files:  38% (650/1710)Updating files:  39% (667/1710)Updating files:  40% (684/1710)Updating files:  41% (702/1710)Updating files:  42% (719/1710)Updating files:  43% (736/1710)Updating files:  44% (753/1710)Updating files:  45% (770/1710)Updating files:  46% (787/1710)Updating files:  47% (804/1710)Updating files:  48% (821/1710)Updating files:  49% (838/1710)Updating files:  50% (855/1710)Updating files:  51% (873/1710)Updating files:  52% (890/1710)Updating files:  53% (907/1710)Updating files:  54% (924/1710)Updating files:  55% (941/1710)Updating files:  56% (958/1710)Updating files:  57% (975/1710)Updating files:  58% (992/1710)Updating files:  59% (1009/1710)Updating files:  60% (1026/1710)Updating files:  61% (1044/1710)Updating files:  62% (1061/1710)Updating files:  63% (1078/1710)Updating files:  64% (1095/1710)Updating files:  65% (1112/1710)Updating files:  66% (1129/1710)Updating files:  67% (1146/1710)Updating files:  68% (1163/1710)Updating files:  69% (1180/1710)Updating files:  70% (1197/1710)Updating files:  71% (1215/1710)Updating files:  72% (1232/1710)Updating files:  73% (1249/1710)Updating files:  74% (1266/1710)Updating files:  75% (1283/1710)Updating files:  76% (1300/1710)Updating files:  77% (1317/1710)Updating files:  78% (1334/1710)Updating files:  79% (1351/1710)Updating files:  80% (1368/1710)Updating files:  81% (1386/1710)Updating files:  82% (1403/1710)Updating files:  83% (1420/1710)Updating files:  84% (1437/1710)Updating files:  85% (1454/1710)Updating files:  86% (1471/1710)Updating files:  87% (1488/1710)Updating files:  88% (1505/1710)Updating files:  89% (1522/1710)Updating files:  90% (1539/1710)Updating files:  91% (1557/1710)Updating files:  92% (1574/1710)Updating files:  93% (1591/1710)Updating files:  94% (1608/1710)Updating files:  95% (1625/1710)Updating files:  96% (1642/1710)Updating files:  97% (1659/1710)Updating files:  98% (1676/1710)Updating files:  99% (1693/1710)Updating files: 100% (1710/1710)Updating files: 100% (1710/1710), done.
+Note: switching to 'b29c8c09a51ca05c7e74b075be5a275c597a0e32'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at b29c8c09a Improve MessagesManager::get_next_local_message_id.
+==> Generating TDLib source files (native build)
+Cloning into '/home/runner/work/_temp/tdlib-build/openssl'...
+warning: refs/tags/openssl-3.5.9 d0ca66a1abe52545f14eca635c648932fcde5615 is not a commit!
+Note: switching to '45e844fa2a14ec92d146bd8f5778ac130b6625fb'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+==> Building OpenSSL (android-arm64) for arm64-v8a
+==> OpenSSL for arm64-v8a installed into /home/runner/work/_temp/tdlib-build/openssl-arm64-v8a
+==> Building TDLib for arm64-v8a (OpenSSL: /home/runner/work/_temp/tdlib-build/openssl-arm64-v8a)
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:154 (include)
+  CMakeLists.txt:3 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /usr/local/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:154 (include)
+  CMakeLists.txt:3 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  CMakeLists.txt:3 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- The CXX compiler identification is Clang 18.0.1
+-- The C compiler identification is Clang 18.0.1
+-- Detecting CXX compiler ABI info
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-jzx7AO/CMakeLists.txt:6 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-jzx7AO/CMakeLists.txt:6 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/local/lib/android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting C compiler ABI info
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-6hdF5o/CMakeLists.txt:6 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-6hdF5o/CMakeLists.txt:6 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/local/lib/android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/bin/clang - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Could NOT find ccache (this is NOT an error)
+-- Found OpenSSL: /home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/lib/libcrypto.a (found version "3.5.9")
+-- Found OpenSSL: /home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/include /home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/lib/libssl.a;/home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/lib/libcrypto.a
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-T2rLhx/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-T2rLhx/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Check if compiler accepts -pthread
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-K7KXdA/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-K7KXdA/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Check if compiler accepts -pthread - yes
+-- Found Threads: TRUE
+-- Performing Test HAVE_STD17
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-OjmYO0/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-OjmYO0/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_STD17 - Success
+-- Performing Test HAVE_CXX_FLAG_WALL
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-apYLDP/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-apYLDP/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WALL - Success
+-- Performing Test HAVE_CXX_FLAG_WEXTRA
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-a8xYOa/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-a8xYOa/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WEXTRA - Success
+-- Performing Test HAVE_CXX_FLAG_FLTO_ODR_TYPE_MERGING
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Y2t63H/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Y2t63H/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_FLTO_ODR_TYPE_MERGING - Failed
+-- Performing Test HAVE_CXX_FLAG_QUNUSED_ARGUMENTS
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-kwAw9u/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-kwAw9u/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_QUNUSED_ARGUMENTS - Success
+-- Performing Test HAVE_CXX_FLAG_WALLOC_ZERO
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Tbz2YO/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Tbz2YO/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WALLOC_ZERO - Failed
+-- Performing Test HAVE_CXX_FLAG_WCXX17_COMPAT_PEDANTIC
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-vMZYQE/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-vMZYQE/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WCXX17_COMPAT_PEDANTIC - Success
+-- Performing Test HAVE_CXX_FLAG_WCAST_QUAL
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-kdpfmr/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-kdpfmr/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WCAST_QUAL - Success
+-- Performing Test HAVE_CXX_FLAG_WCONVERSION
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-4xcGg6/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-4xcGg6/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WCONVERSION - Success
+-- Performing Test HAVE_CXX_FLAG_WDEPRECATED
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-n7bFUM/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-n7bFUM/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WDEPRECATED - Success
+-- Performing Test HAVE_CXX_FLAG_WDUPLICATED_BRANCHES
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-IPZxQK/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-IPZxQK/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WDUPLICATED_BRANCHES - Failed
+-- Performing Test HAVE_CXX_FLAG_WDUPLICATED_COND
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-BjWxFS/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-BjWxFS/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WDUPLICATED_COND - Failed
+-- Performing Test HAVE_CXX_FLAG_WIMPLICIT_FALLTHROUGH_2
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-M9EO6E/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-M9EO6E/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WIMPLICIT_FALLTHROUGH_2 - Failed
+-- Performing Test HAVE_CXX_FLAG_WLOGICAL_OP
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-O70A6W/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-O70A6W/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WLOGICAL_OP - Failed
+-- Performing Test HAVE_CXX_FLAG_WPSABI
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-E5EY78/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-E5EY78/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WPSABI - Success
+-- Performing Test HAVE_CXX_FLAG_WSIGN_CONVERSION
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-SjQjW6/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-SjQjW6/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WSIGN_CONVERSION - Success
+-- Performing Test HAVE_CXX_FLAG_WTAUTOLOGICAL_COMPARE
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-k3tk0R/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-k3tk0R/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WTAUTOLOGICAL_COMPARE - Success
+-- Performing Test HAVE_CXX_FLAG_WUNKNOWN_WARNING_OPTION
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-CUDphl/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-CUDphl/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WUNKNOWN_WARNING_OPTION - Success
+-- Performing Test HAVE_CXX_FLAG_WUNUSED_COMMAND_LINE_ARGUMENT
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Ntb0Zy/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Ntb0Zy/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WUNUSED_COMMAND_LINE_ARGUMENT - Success
+-- Performing Test HAVE_CXX_FLAG_WUNUSED_PARAMETER
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-HjFMTP/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-HjFMTP/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WUNUSED_PARAMETER - Success
+-- Performing Test HAVE_CXX_FLAG_WNON_VIRTUAL_DTOR
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-fhsuRC/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-fhsuRC/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WNON_VIRTUAL_DTOR - Success
+-- Performing Test HAVE_CXX_FLAG_WODR
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-uo4cYZ/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-uo4cYZ/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WODR - Success
+-- Performing Test HAVE_CXX_FLAG_WPOINTER_ARITH
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Fj9eHs/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Fj9eHs/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WPOINTER_ARITH - Success
+-- Performing Test HAVE_CXX_FLAG_WSIGN_COMPARE
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-8eEuED/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-8eEuED/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WSIGN_COMPARE - Success
+-- Performing Test HAVE_CXX_FLAG_WUNUSED_MEMBER_FUNCTION
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Cj2dY4/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Cj2dY4/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WUNUSED_MEMBER_FUNCTION - Success
+-- Performing Test HAVE_CXX_FLAG_WUNUSED_PRIVATE_FIELD
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-ci0h2X/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-ci0h2X/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WUNUSED_PRIVATE_FIELD - Success
+-- Performing Test HAVE_CXX_FLAG_WVLA
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-T5JQHg/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-T5JQHg/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WVLA - Success
+-- Performing Test HAVE_CXX_FLAG_FNO_UNWIND_TABLES
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-pbBAsc/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-pbBAsc/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_FNO_UNWIND_TABLES - Success
+-- Performing Test HAVE_CXX_FLAG_FNO_ASYNCHRONOUS_UNWIND_TABLES
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Fc7jr3/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Fc7jr3/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_FNO_ASYNCHRONOUS_UNWIND_TABLES - Success
+-- Git state: b29c8c09a51ca05c7e74b075be5a275c597a0e32
+-- Found ZLIB: /usr/local/lib/android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/24/libz.so (found version "1.3.0.1")
+-- Found ZLIB: /usr/local/lib/android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include /usr/local/lib/android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/24/libz.so
+-- Performing Test ATOMICS_FOUND
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-rRSTh5/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-rRSTh5/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test ATOMICS_FOUND - Success
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-34fpXn/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-34fpXn/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Zj1RoM/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Zj1RoM/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-xPU1an/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-xPU1an/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+-- Configuring done (2.5s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/runner/work/_temp/tdlib-build/build-arm64-v8a
+[1/612] 
+[2/612] 
+[3/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/Clocks.cpp.o
+[4/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/MemoryMapping.cpp.o
+[5/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/platform.cpp.o
+[6/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/FileFd.cpp.o
+[7/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/IPAddress.cpp.o
+[8/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/PollFlags.cpp.o
+[9/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/rlimit.cpp.o
+[10/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/path.cpp.o
+[11/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/ServerSocketFd.cpp.o
+[12/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/signals.cpp.o
+[13/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/sleep.cpp.o
+[14/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/SocketFd.cpp.o
+[15/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/stacktrace.cpp.o
+[16/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/Stat.cpp.o
+[17/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/StdStreams.cpp.o
+[18/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/thread_local.cpp.o
+[19/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/wstring_convert.cpp.o
+[20/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/UdpSocketFd.cpp.o
+[21/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/EventFdBsd.cpp.o
+[22/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/uname.cpp.o
+[23/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/EventFdWindows.cpp.o
+[24/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/Iocp.cpp.o
+[25/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/KQueue.cpp.o
+[26/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/user.cpp.o
+[27/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/Poll.cpp.o
+[28/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/Select.cpp.o
+[29/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/Epoll.cpp.o
+[30/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/NativeFd.cpp.o
+[31/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/WineventPoll.cpp.o
+[32/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/EventFdLinux.cpp.o
+[33/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/generate/auto/mime_type_to_extension.cpp.o
+[34/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/generate/auto/extension_to_mime_type.cpp.o
+[35/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/ThreadIdGuard.cpp.o
+[36/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/ThreadPthread.cpp.o
+[37/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/BigNum.cpp.o
+[38/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/base64.cpp.o
+[39/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/AsyncFileLog.cpp.o
+[40/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/buffer.cpp.o
+[41/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/check.cpp.o
+[42/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/BufferedUdp.cpp.o
+[43/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/ExitGuard.cpp.o
+[44/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/Ed25519.cpp.o
+[45/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/crypto.cpp.o
+[46/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/emoji.cpp.o
+[47/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/FileLog.cpp.o
+[48/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/find_boundary.cpp.o
+[49/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/filesystem.cpp.o
+[50/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/FlatHashTable.cpp.o
+[51/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/FloodControlGlobal.cpp.o
+[52/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/GzipByteFlow.cpp.o
+[53/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/Gzip.cpp.o
+[54/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/HttpDate.cpp.o
+[55/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/HttpUrl.cpp.o
+[56/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/Hints.cpp.o
+[57/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/logging.cpp.o
+[58/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/JsonBuilder.cpp.o
+[59/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/MpmcQueue.cpp.o
+[60/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/misc.cpp.o
+[61/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/PathView.cpp.o
+[62/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/SharedSlice.cpp.o
+[63/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/StackAllocator.cpp.o
+[64/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/Slice.cpp.o
+[65/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/Random.cpp.o
+[66/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/OptionParser.cpp.o
+[67/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/Status.cpp.o
+[68/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/StringBuilder.cpp.o
+[69/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/Time.cpp.o
+[70/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/Timer.cpp.o
+[71/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/tests.cpp.o
+[72/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/tl_parsers.cpp.o
+[73/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/TsCerr.cpp.o
+[74/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/translit.cpp.o
+[75/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/TsLog.cpp.o
+[76/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/TsFileLog.cpp.o
+[77/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/unicode.cpp.o
+[78/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/MimeType.cpp.o
+[79/612] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/utf8.cpp.o
+[80/612] Linking CXX static library tdutils/libtdutils.a
+[81/612] Building CXX object tdactor/CMakeFiles/tdactor.dir/td/actor/ConcurrentScheduler.cpp.o
+[82/612] Building CXX object tdactor/CMakeFiles/tdactor.dir/td/actor/MultiTimeout.cpp.o
+[83/612] Building CXX object tdactor/CMakeFiles/tdactor.dir/td/actor/MultiPromise.cpp.o
+[84/612] Building CXX object tdactor/CMakeFiles/tdactor.dir/td/actor/impl/Scheduler.cpp.o
+[85/612] Linking CXX static library tdactor/libtdactor.a
+[86/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/HttpChunkedByteFlow.cpp.o
+[87/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/HttpContentLengthByteFlow.cpp.o
+[88/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/HttpConnectionBase.cpp.o
+[89/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/HttpHeaderCreator.cpp.o
+[90/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/HttpFile.cpp.o
+[91/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/GetHostByNameActor.cpp.o
+[92/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/HttpQuery.cpp.o
+[93/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/HttpProxy.cpp.o
+[94/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/HttpInboundConnection.cpp.o
+[95/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/HttpOutboundConnection.cpp.o
+[96/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/SslStream.cpp.o
+[97/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/Socks5.cpp.o
+[98/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/SslCtx.cpp.o
+[99/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/HttpReader.cpp.o
+[100/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/TcpListener.cpp.o
+[101/612] 
+[102/612] 
+[103/612] 
+[104/612] 
+[105/612] 
+[106/612] 
+[107/612] 
+[108/612] 
+[109/612] 
+[110/612] 
+[111/612] 
+[112/612] 
+[113/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/TransparentProxy.cpp.o
+[114/612] Building CXX object tdnet/CMakeFiles/tdnet.dir/td/net/Wget.cpp.o
+[115/612] Building CXX object CMakeFiles/tdapi.dir/td/generate/auto/td/telegram/td_api_1.cpp.o
+[116/612] Building CXX object CMakeFiles/tdapi.dir/td/generate/auto/td/telegram/td_api_2.cpp.o
+[117/612] Building CXX object CMakeFiles/tdapi.dir/td/generate/auto/td/telegram/td_api_0.cpp.o
+[118/612] Building CXX object CMakeFiles/tdapi.dir/td/generate/auto/td/telegram/td_api_5.cpp.o
+[119/612] Building CXX object CMakeFiles/tdapi.dir/td/generate/auto/td/telegram/td_api_4.cpp.o
+[120/612] Building CXX object CMakeFiles/tdapi.dir/td/generate/auto/td/telegram/td_api_3.cpp.o
+[121/612] Building CXX object CMakeFiles/tdapi.dir/td/generate/auto/td/telegram/td_api_6.cpp.o
+[122/612] Building CXX object CMakeFiles/tdapi.dir/td/generate/auto/td/telegram/td_api_7.cpp.o
+[123/612] Building CXX object CMakeFiles/tdapi.dir/td/tl/tl_jni_object.cpp.o
+[124/612] Building CXX object CMakeFiles/tdapi.dir/td/generate/auto/td/telegram/td_api_8.cpp.o
+[125/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/AuthData.cpp.o
+[126/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/ConnectionManager.cpp.o
+[127/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/DhHandshake.cpp.o
+[128/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/Handshake.cpp.o
+[129/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/HandshakeActor.cpp.o
+[130/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/HttpTransport.cpp.o
+[131/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/IStreamTransport.cpp.o
+[132/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/KDF.cpp.o
+[133/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/Ping.cpp.o
+[134/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/PingConnection.cpp.o
+[135/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/ProxySecret.cpp.o
+[136/612] Building C object sqlite/CMakeFiles/tdsqlite.dir/sqlite/sqlite3.c.o
+[137/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/RawConnection.cpp.o
+[138/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/RSA.cpp.o
+[139/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/TcpTransport.cpp.o
+[140/612] Building CXX object CMakeFiles/tdapi.dir/td/generate/auto/td/telegram/td_api_9.cpp.o
+[141/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/TlsInit.cpp.o
+[142/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/TlsReaderByteFlow.cpp.o
+[143/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/Transport.cpp.o
+[144/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/utils.cpp.o
+[145/612] Building CXX object CMakeFiles/tdmtproto.dir/td/mtproto/SessionConnection.cpp.o
+[146/612] Building CXX object tde2e/CMakeFiles/tde2e.dir/td/e2e/bip39.cpp.o
+[147/612] Building CXX object CMakeFiles/tdmtproto.dir/td/generate/auto/td/mtproto/mtproto_api.cpp.o
+[148/612] Building CXX object tde2e/CMakeFiles/tde2e.dir/td/e2e/BitString.cpp.o
+[149/612] Building CXX object tde2e/CMakeFiles/tde2e.dir/td/e2e/CheckSharedSecret.cpp.o
+[150/612] Building CXX object tde2e/CMakeFiles/tde2e.dir/td/e2e/DecryptedKey.cpp.o
+[151/612] Building CXX object tde2e/CMakeFiles/tde2e.dir/td/e2e/Blockchain.cpp.o
+[152/612] Building CXX object tde2e/CMakeFiles/tde2e.dir/td/e2e/EncryptedKey.cpp.o
+[153/612] Building CXX object CMakeFiles/tdcore.dir/cmake_pch.hxx.pch
+[154/612] Building CXX object tde2e/CMakeFiles/tde2e.dir/td/e2e/Call.cpp.o
+[155/612] Building CXX object tde2e/CMakeFiles/tde2e.dir/td/e2e/Keys.cpp.o
+[156/612] Building CXX object tde2e/CMakeFiles/tde2e.dir/td/e2e/MessageEncryption.cpp.o
+[157/612] Building CXX object tde2e/CMakeFiles/tde2e.dir/td/e2e/EncryptedStorage.cpp.o
+[158/612] Building CXX object tde2e/CMakeFiles/tde2e.dir/td/e2e/Mnemonic.cpp.o
+[159/612] Building CXX object tde2e/CMakeFiles/tde2e.dir/td/e2e/QRHandshake.cpp.o
+[160/612] Linking CXX static library tdnet/libtdnet.a
+[161/612] Linking C static library sqlite/libtdsqlite.a
+[162/612] Building CXX object tde2e/CMakeFiles/tde2e.dir/td/e2e/Trie.cpp.o
+[163/612] Building CXX object tde2e/CMakeFiles/tde2e.dir/__/td/generate/auto/td/telegram/e2e_api.cpp.o
+[164/612] Building CXX object tddb/CMakeFiles/tddb.dir/td/db/binlog/BinlogEvent.cpp.o
+[165/612] Building CXX object tde2e/CMakeFiles/tde2e.dir/td/e2e/e2e_api.cpp.o
+[166/612] Building CXX object tddb/CMakeFiles/tddb.dir/td/db/binlog/Binlog.cpp.o
+[167/612] Building CXX object tddb/CMakeFiles/tddb.dir/td/db/binlog/detail/BinlogEventsBuffer.cpp.o
+[168/612] Building CXX object tddb/CMakeFiles/tddb.dir/td/db/binlog/detail/BinlogEventsProcessor.cpp.o
+[169/612] Building CXX object tddb/CMakeFiles/tddb.dir/td/db/detail/RawSqliteDb.cpp.o
+[170/612] Building CXX object tddb/CMakeFiles/tddb.dir/td/db/SqliteConnectionSafe.cpp.o
+[171/612] Building CXX object tddb/CMakeFiles/tddb.dir/td/db/binlog/ConcurrentBinlog.cpp.o
+[172/612] Building CXX object tddb/CMakeFiles/tddb.dir/td/db/SqliteKeyValue.cpp.o
+[173/612] Building CXX object tddb/CMakeFiles/tddb.dir/td/db/SqliteDb.cpp.o
+[174/612] 
+[175/612] 
+[176/612] 
+[177/612] 
+[178/612] 
+[179/612] 
+[180/612] 
+[181/612] 
+[182/612] 
+[183/612] 
+[184/612] 
+[185/612] Linking CXX static library libtdapi.a
+[186/612] Linking CXX static library libtdmtproto.a
+[187/612] Building CXX object tddb/CMakeFiles/tddb.dir/td/db/SqliteStatement.cpp.o
+[188/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ActiveStoryState.cpp.o
+[189/612] Building CXX object tddb/CMakeFiles/tddb.dir/td/db/SqliteKeyValueAsync.cpp.o
+[190/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/AgeVerificationParameters.cpp.o
+[191/612] Building CXX object tddb/CMakeFiles/tddb.dir/td/db/TQueue.cpp.o
+[192/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/AiComposeStyle.cpp.o
+[193/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/AffiliateType.cpp.o
+[194/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/AiComposeToneExample.cpp.o
+[195/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/AlarmManager.cpp.o
+[196/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/AiComposeTone.cpp.o
+[197/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Application.cpp.o
+[198/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/AuctionBidLevel.cpp.o
+[199/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/AccountManager.cpp.o
+[200/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/AnimationsManager.cpp.o
+[201/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/AudiosManager.cpp.o
+[202/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/AutoDownloadSettings.cpp.o
+[203/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BackgroundInfo.cpp.o
+[204/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/AttachMenuManager.cpp.o
+[205/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BackgroundType.cpp.o
+[206/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BaseTheme.cpp.o
+[207/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Birthdate.cpp.o
+[208/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/AutosaveManager.cpp.o
+[209/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BotAccessSettings.cpp.o
+[210/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/AuthManager.cpp.o
+[211/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BoostManager.cpp.o
+[212/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BotCommandScope.cpp.o
+[213/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BotCommand.cpp.o
+[214/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BotMenuButton.cpp.o
+[215/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BotQueries.cpp.o
+[216/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BotVerification.cpp.o
+[217/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BotVerifierSettings.cpp.o
+[218/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BusinessAwayMessage.cpp.o
+[219/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BusinessAwayMessageSchedule.cpp.o
+[220/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BotRecommendationManager.cpp.o
+[221/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BackgroundManager.cpp.o
+[222/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BusinessBotRights.cpp.o
+[223/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BusinessChatLink.cpp.o
+[224/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BusinessBotManageBar.cpp.o
+[225/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BusinessConnectedBot.cpp.o
+[226/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BusinessGreetingMessage.cpp.o
+[227/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BusinessInfo.cpp.o
+[228/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BotInfoManager.cpp.o
+[229/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BusinessIntro.cpp.o
+[230/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BusinessRecipients.cpp.o
+[231/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BusinessWorkHours.cpp.o
+[232/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BusinessManager.cpp.o
+[233/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/CallDiscardReason.cpp.o
+[234/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/CallbackQueriesManager.cpp.o
+[235/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ChannelParticipantFilter.cpp.o
+[236/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/CallActor.cpp.o
+[237/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/BusinessConnectionManager.cpp.o
+[238/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ChannelRecommendationManager.cpp.o
+[239/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ChatReactions.cpp.o
+[240/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ChatTheme.cpp.o
+[241/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/CallManager.cpp.o
+[242/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ClientActor.cpp.o
+[243/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/CommonDialogManager.cpp.o
+[244/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ConnectionState.cpp.o
+[245/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ConnectionStateManager.cpp.o
+[246/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Contact.cpp.o
+[247/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/CountryInfoManager.cpp.o
+[248/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/CurrencyAmount.cpp.o
+[249/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DelayDispatcher.cpp.o
+[250/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ConfigManager.cpp.o
+[251/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Dependencies.cpp.o
+[252/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/CommunityManager.cpp.o
+[253/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DeviceTokenManager.cpp.o
+[254/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DhCache.cpp.o
+[255/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogAction.cpp.o
+[256/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogActionBar.cpp.o
+[257/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogAdministrator.cpp.o
+[258/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogActionManager.cpp.o
+[259/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogDb.cpp.o
+[260/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogFilterInviteLink.cpp.o
+[261/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogEventLog.cpp.o
+[262/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogId.cpp.o
+[263/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogInviteLink.cpp.o
+[264/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogFilter.cpp.o
+[265/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogListId.cpp.o
+[266/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogLocation.cpp.o
+[267/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ChatManager.cpp.o
+[268/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogNotificationSettings.cpp.o
+[269/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogParticipant.cpp.o
+[270/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogInviteLinkManager.cpp.o
+[271/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogParticipantFilter.cpp.o
+[272/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogFilterManager.cpp.o
+[273/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogSource.cpp.o
+[274/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogPhoto.cpp.o
+[275/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Dimensions.cpp.o
+[276/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DiffText.cpp.o
+[277/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DisallowedGiftsSettings.cpp.o
+[278/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Document.cpp.o
+[279/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DocumentsManager.cpp.o
+[280/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogManager.cpp.o
+[281/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DownloadManagerCallback.cpp.o
+[282/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DraftMessage.cpp.o
+[283/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/EmailVerification.cpp.o
+[284/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DownloadManager.cpp.o
+[285/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/EmojiGameInfo.cpp.o
+[286/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/EmojiGroupType.cpp.o
+[287/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DialogParticipantManager.cpp.o
+[288/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/EmojiGroup.cpp.o
+[289/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/FactCheck.cpp.o
+[290/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/DraftMessageManager.cpp.o
+[291/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileBitmask.cpp.o
+[292/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/EmojiStatus.cpp.o
+[293/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileDownloader.cpp.o
+[294/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileDownloadManager.cpp.o
+[295/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileEncryptionKey.cpp.o
+[296/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileFromBytes.cpp.o
+[297/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileGcParameters.cpp.o
+[298/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileDb.cpp.o
+[299/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileGcWorker.cpp.o
+[300/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileHashUploader.cpp.o
+[301/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileLoadManager.cpp.o
+[302/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/FileReferenceManager.cpp.o
+[303/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileLoaderUtils.cpp.o
+[304/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileGenerateManager.cpp.o
+[305/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileType.cpp.o
+[306/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileStats.cpp.o
+[307/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileStatsWorker.cpp.o
+[308/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileUploadId.cpp.o
+[309/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileUploader.cpp.o
+[310/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/PartsManager.cpp.o
+[311/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/ResourceState.cpp.o
+[312/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/FormattedDate.cpp.o
+[313/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileUploadManager.cpp.o
+[314/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ForumTopicEditedData.cpp.o
+[315/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/ResourceManager.cpp.o
+[316/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ForumTopicIcon.cpp.o
+[317/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ForumTopicInfo.cpp.o
+[318/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ForumTopic.cpp.o
+[319/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Game.cpp.o
+[320/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/GiveawayParameters.cpp.o
+[321/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/GameManager.cpp.o
+[322/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/GlobalPrivacySettings.cpp.o
+[323/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/GroupCallJoinParameters.cpp.o
+[324/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Global.cpp.o
+[325/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/GroupCallMessage.cpp.o
+[326/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/GroupCallMessageLimit.cpp.o
+[327/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ForumTopicManager.cpp.o
+[328/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/GroupCallParticipantOrder.cpp.o
+[329/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/GroupCallParticipant.cpp.o
+[330/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/GroupCallVideoPayload.cpp.o
+[331/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/HashtagHints.cpp.o
+[332/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/files/FileManager.cpp.o
+[333/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/InlineKeyboardButton.cpp.o
+[334/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/InputBusinessChatLink.cpp.o
+[335/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/InputCallId.cpp.o
+[336/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/InputDialogId.cpp.o
+[337/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/InlineMessageManager.cpp.o
+[338/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/InputGroupCallId.cpp.o
+[339/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/InputGroupCall.cpp.o
+[340/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/InputMessageText.cpp.o
+[341/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/JoinChatBotResult.cpp.o
+[342/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/InputInvoice.cpp.o
+[343/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/JsonValue.cpp.o
+[344/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/KeyboardButtonStyle.cpp.o
+[345/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/LabeledPricePart.cpp.o
+[346/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/KeyboardButton.cpp.o
+[347/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/InlineQueriesManager.cpp.o
+[348/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Location.cpp.o
+[349/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/logevent/LogEventHelper.cpp.o
+[350/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Logging.cpp.o
+[351/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/LanguagePackManager.cpp.o
+[352/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MediaAreaCoordinates.cpp.o
+[353/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MediaArea.cpp.o
+[354/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageContentType.cpp.o
+[355/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageCopyOptions.cpp.o
+[356/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/LinkManager.cpp.o
+[357/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageCover.cpp.o
+[358/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/GroupCallManager.cpp.o
+[359/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageDb.cpp.o
+[360/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageForwardInfo.cpp.o
+[361/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageExtendedMedia.cpp.o
+[362/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageId.cpp.o
+[363/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageInputReplyTo.cpp.o
+[364/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageEntity.cpp.o
+[365/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageOrigin.cpp.o
+[366/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageImportManager.cpp.o
+[367/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageQuote.cpp.o
+[368/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageReactor.cpp.o
+[369/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageReplyHeader.cpp.o
+[370/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageReplyInfo.cpp.o
+[371/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageSearchFilter.cpp.o
+[372/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageReaction.cpp.o
+[373/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageSelfDestructType.cpp.o
+[374/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageSearchOffset.cpp.o
+[375/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageSendOptions.cpp.o
+[376/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageSender.cpp.o
+[377/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessagesInfo.cpp.o
+[378/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageSource.cpp.o
+[379/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageThreadDb.cpp.o
+[380/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageContent.cpp.o
+[381/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageTtl.cpp.o
+[382/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageTopic.cpp.o
+[383/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageViewer.cpp.o
+[384/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/misc.cpp.o
+[385/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MissingInvitee.cpp.o
+[386/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/AuthDataShared.cpp.o
+[387/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/DcAuthManager.cpp.o
+[388/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/DcOptionsSet.cpp.o
+[389/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/MtprotoHeader.cpp.o
+[390/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/NetActor.cpp.o
+[391/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/NetQuery.cpp.o
+[392/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/NetQueryCreator.cpp.o
+[393/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessageQueryManager.cpp.o
+[394/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/ConnectionCreator.cpp.o
+[395/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/NetQueryDelayer.cpp.o
+[396/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/NetQueryStats.cpp.o
+[397/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/NetQueryDispatcher.cpp.o
+[398/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/NetQueryVerifier.cpp.o
+[399/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/NetStatsManager.cpp.o
+[400/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/Proxy.cpp.o
+[401/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/PublicRsaKeySharedCdn.cpp.o
+[402/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/PublicRsaKeySharedMain.cpp.o
+[403/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/PublicRsaKeyWatchdog.cpp.o
+[404/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/ProxyChecker.cpp.o
+[405/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/SessionMultiProxy.cpp.o
+[406/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/SessionProxy.cpp.o
+[407/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/NewPasswordState.cpp.o
+[408/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/NotificationGroupInfo.cpp.o
+[409/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/NotificationGroupType.cpp.o
+[410/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/Session.cpp.o
+[411/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/net/WebProxyManager.cpp.o
+[412/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/NotificationSettingsScope.cpp.o
+[413/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/NotificationSound.cpp.o
+[414/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/NotificationType.cpp.o
+[415/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/OnlineManager.cpp.o
+[416/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/NotificationSettingsManager.cpp.o
+[417/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/OrderedMessage.cpp.o
+[418/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/OrderInfo.cpp.o
+[419/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/OptionManager.cpp.o
+[420/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Outline.cpp.o
+[421/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Passkey.cpp.o
+[422/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/PaidReactionType.cpp.o
+[423/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/NotificationManager.cpp.o
+[424/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/PeerColor.cpp.o
+[425/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/PeerColorCollectible.cpp.o
+[426/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/PeopleNearbyManager.cpp.o
+[427/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/PasswordManager.cpp.o
+[428/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Payments.cpp.o
+[429/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/PhoneNumberManager.cpp.o
+[430/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/PhotoSizeSource.cpp.o
+[431/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Photo.cpp.o
+[432/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/PhotoSize.cpp.o
+[433/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/PollOption.cpp.o
+[434/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/PremiumGiftOption.cpp.o
+[435/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/PrivacyManager.cpp.o
+[436/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ProfileShareTheme.cpp.o
+[437/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ProfileTab.cpp.o
+[438/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Premium.cpp.o
+[439/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/QueryCombiner.cpp.o
+[440/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/PromoDataManager.cpp.o
+[441/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/QueryMerger.cpp.o
+[442/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ReactionListType.cpp.o
+[443/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/PollManager.cpp.o
+[444/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ReactionNotificationSettings.cpp.o
+[445/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ReactionNotificationsFrom.cpp.o
+[446/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ReactionType.cpp.o
+[447/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/RecentDialogList.cpp.o
+[448/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ReferralProgramInfo.cpp.o
+[449/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ReactionManager.cpp.o
+[450/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ReferralProgramManager.cpp.o
+[451/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ReferralProgramParameters.cpp.o
+[452/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ReferralProgramSortOrder.cpp.o
+[453/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/QuickReplyManager.cpp.o
+[454/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ReportReason.cpp.o
+[455/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/RequestedDialogType.cpp.o
+[456/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ReplyMarkup.cpp.o
+[457/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/RepliedMessageInfo.cpp.o
+[458/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/RichButtonStyle.cpp.o
+[459/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/RestrictionReason.cpp.o
+[460/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/RichMessageMedia.cpp.o
+[461/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/RichMessage.cpp.o
+[462/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/RichText.cpp.o
+[463/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SavedMessagesTopicId.cpp.o
+[464/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ScopeNotificationSettings.cpp.o
+[465/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SearchPostsFlood.cpp.o
+[466/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SavedMessagesManager.cpp.o
+[467/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SecretChatDb.cpp.o
+[468/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SecretChatActor.cpp.o
+[469/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/MessagesManager.cpp.o
+[470/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SecretInputMedia.cpp.o
+[471/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SecretChatsManager.cpp.o
+[472/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SecureStorage.cpp.o
+[473/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SendCodeHelper.cpp.o
+[474/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SentEmailCode.cpp.o
+[475/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SequenceDispatcher.cpp.o
+In file included from /home/runner/work/_temp/tdlib-build/td/td/telegram/SequenceDispatcher.cpp:7:
+/home/runner/work/_temp/tdlib-build/td/td/telegram/SequenceDispatcher.h:46:10: warning: private field 'session_rand_' is not used [-Wunused-private-field]
+   46 |   uint32 session_rand_ = Random::secure_int32();
+      |          ^
+1 warning generated.
+[476/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SharedDialog.cpp.o
+[477/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SpecialStickerSetType.cpp.o
+[478/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SecureValue.cpp.o
+[479/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarAmount.cpp.o
+[480/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SecureManager.cpp.o
+[481/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarGift.cpp.o
+[482/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarGiftAttributeId.cpp.o
+[483/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarGiftAttributeRarity.cpp.o
+[484/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarGiftAttribute.cpp.o
+[485/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarGiftAuctionRound.cpp.o
+[486/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarGiftAuctionUserState.cpp.o
+[487/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarGiftBackground.cpp.o
+[488/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarGiftCollection.cpp.o
+[489/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarGiftAuctionState.cpp.o
+[490/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarGiftId.cpp.o
+[491/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SponsoredMessageManager.cpp.o
+[492/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarGiftResalePrice.cpp.o
+[493/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarGiftSettings.cpp.o
+[494/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarRating.cpp.o
+[495/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarSubscription.cpp.o
+[496/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarSubscriptionPricing.cpp.o
+[497/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StateManager.cpp.o
+[498/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarManager.cpp.o
+[499/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StickerFormat.cpp.o
+[500/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StickerListType.cpp.o
+[501/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StickerMaskPosition.cpp.o
+[502/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StatisticsManager.cpp.o
+[503/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StickerPhotoSize.cpp.o
+[504/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StickerSetId.cpp.o
+[505/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StickerType.cpp.o
+[506/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StarGiftManager.cpp.o
+[507/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StorageManager.cpp.o
+[508/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StoryAlbum.cpp.o
+[509/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StoryContentType.cpp.o
+[510/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StoryDb.cpp.o
+[511/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StoryForwardInfo.cpp.o
+[512/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StoryContent.cpp.o
+[513/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StoryInteractionInfo.cpp.o
+[514/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StoryStealthMode.cpp.o
+[515/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StoryViewer.cpp.o
+[516/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SuggestedAction.cpp.o
+[517/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Requests.cpp.o
+[518/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SuggestedPost.cpp.o
+[519/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SuggestedPostPrice.cpp.o
+[520/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SuggestedActionManager.cpp.o
+[521/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Support.cpp.o
+[522/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TargetDialogTypes.cpp.o
+[523/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/SynchronousRequests.cpp.o
+[524/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TdDb.cpp.o
+[525/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TempPasswordState.cpp.o
+[526/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TermsOfService.cpp.o
+[527/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TermsOfServiceManager.cpp.o
+[528/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StoryManager.cpp.o
+[529/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Td.cpp.o
+[530/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ThemeSettings.cpp.o
+[531/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ToDoCompletion.cpp.o
+[532/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ToDoItem.cpp.o
+[533/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ThemeManager.cpp.o
+[534/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TonAmount.cpp.o
+[535/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TimeZoneManager.cpp.o
+[536/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/ToDoList.cpp.o
+[537/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/StickersManager.cpp.o
+[538/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TonWalletCard.cpp.o
+[539/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TonNft.cpp.o
+[540/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TonWalletOwnershipProof.cpp.o
+[541/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TopDialogCategory.cpp.o
+[542/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TonWalletCardSticker.cpp.o
+[543/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TranscriptionInfo.cpp.o
+[544/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TopDialogManager.cpp.o
+[545/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TranscriptionManager.cpp.o
+[546/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/UserId.cpp.o
+[547/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TranslationManager.cpp.o
+[548/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Usernames.cpp.o
+[549/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/UserPrivacySetting.cpp.o
+[550/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/TonWalletManager.cpp.o
+[551/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/UserPrivacySettingRule.cpp.o
+[552/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/UserStarGift.cpp.o
+[553/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/Venue.cpp.o
+[554/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/VerificationStatus.cpp.o
+[555/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/VideoNotesManager.cpp.o
+[556/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/VideosManager.cpp.o
+[557/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/WebApp.cpp.o
+[558/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/VoiceNotesManager.cpp.o
+[559/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/WebAppOpenParameters.cpp.o
+[560/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/WebBrowserManager.cpp.o
+[561/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/WebBrowserSettings.cpp.o
+[562/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/WebDomainException.cpp.o
+[563/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/UpdatesManager.cpp.o
+[564/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/WebAppManager.cpp.o
+[565/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/WelcomeMessageManager.cpp.o
+[566/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/WidgetManager.cpp.o
+[567/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/WebPageBlock.cpp.o
+[568/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/WebPagesManager.cpp.o
+[569/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/UserManager.cpp.o
+[570/612] Building CXX object CMakeFiles/tdcore.dir/td/generate/auto/td/telegram/telegram_api_1.cpp.o
+[571/612] Building CXX object CMakeFiles/tdcore.dir/td/generate/auto/td/telegram/telegram_api_0.cpp.o
+[572/612] Building CXX object CMakeFiles/tdcore.dir/td/generate/auto/td/telegram/telegram_api_2.cpp.o
+[573/612] Building CXX object CMakeFiles/tdcore.dir/td/generate/auto/td/telegram/telegram_api_3.cpp.o
+[574/612] Building CXX object CMakeFiles/tdcore.dir/td/generate/auto/td/telegram/telegram_api_5.cpp.o
+[575/612] Building CXX object CMakeFiles/tdcore.dir/td/generate/auto/td/telegram/telegram_api_4.cpp.o
+[576/612] Building CXX object CMakeFiles/tdcore.dir/td/generate/auto/td/telegram/telegram_api_7.cpp.o
+[577/612] Building CXX object CMakeFiles/tdcore.dir/td/generate/auto/td/telegram/secret_api.cpp.o
+[578/612] Building CXX object CMakeFiles/tdcore.dir/td/telegram/GitCommitHash.cpp.o
+[579/612] Linking CXX static library tde2e/libtde2e.a
+[580/612] Linking CXX static library tddb/libtddb.a
+[581/612] Building CXX object CMakeFiles/tdcore.dir/td/generate/auto/td/telegram/telegram_api_6.cpp.o
+[582/612] Building CXX object CMakeFiles/tdclient.dir/td/telegram/Log.cpp.o
+[583/612] 
+[584/612] 
+[585/612] 
+[586/612] 
+[587/612] 
+[588/612] 
+[589/612] 
+[590/612] 
+[591/612] 
+[592/612] 
+[593/612] Building CXX object CMakeFiles/tdcore.dir/td/generate/auto/td/telegram/telegram_api_8.cpp.o
+[594/612] Building CXX object CMakeFiles/tdclient.dir/td/telegram/Client.cpp.o
+[595/612] Building CXX object CMakeFiles/tdcore.dir/td/generate/auto/td/telegram/telegram_api_9.cpp.o
+[596/612] Linking CXX static library libtdcore.a
+[597/612] Linking CXX static library libtdclient.a
+[598/612] Building CXX object CMakeFiles/tdjson_private.dir/td/generate/auto/td/telegram/td_api_json_0.cpp.o
+[599/612] Building CXX object CMakeFiles/tdjson_private.dir/td/generate/auto/td/telegram/td_api_json_2.cpp.o
+[600/612] Building CXX object CMakeFiles/tdjson_private.dir/td/generate/auto/td/telegram/td_api_json_1.cpp.o
+[601/612] Building CXX object CMakeFiles/tdjson_private.dir/td/generate/auto/td/telegram/td_api_json_3.cpp.o
+[602/612] Building CXX object CMakeFiles/tdjson_private.dir/td/generate/auto/td/telegram/td_api_json_4.cpp.o
+[603/612] Building CXX object CMakeFiles/tdjson_private.dir/td/generate/auto/td/telegram/td_api_json_5.cpp.o
+[604/612] Building CXX object CMakeFiles/tdjson_private.dir/td/generate/auto/td/telegram/td_api_json_6.cpp.o
+[605/612] Building CXX object CMakeFiles/tdjson_private.dir/td/generate/auto/td/telegram/td_api_json_8.cpp.o
+[606/612] Building CXX object CMakeFiles/tdjson_private.dir/td/generate/auto/td/telegram/td_api_json_7.cpp.o
+[607/612] Building CXX object CMakeFiles/tdjson_private.dir/td/telegram/ClientJson.cpp.o
+[608/612] Building CXX object CMakeFiles/tdjson.dir/td/telegram/td_log.cpp.o
+[609/612] Building CXX object CMakeFiles/tdjson.dir/td/telegram/td_json_client.cpp.o
+[610/612] Building CXX object CMakeFiles/tdjson_private.dir/td/generate/auto/td/telegram/td_api_json_9.cpp.o
+[611/612] Linking CXX static library libtdjson_private.a
+[612/612] Linking CXX shared library libtdjson.so
+total 52304
+drwxr-xr-x 2 runner runner     4096 Dec  1 07:26 .
+drwxr-xr-x 3 runner runner     4096 Dec  1 07:26 ..
+-rwxr-xr-x 1 runner runner  1794776 Dec  1 07:26 libc++_shared.so
+-rwxr-xr-x 1 runner runner 51751304 Dec  1 07:26 libtdjson.so
+==> arm64-v8a done: /home/runner/work/Shadowgram-Android/Shadowgram-Android/app/src/main/jniLibs/arm64-v8a
+
+TDLib is in place. Now build the app: ./gradlew assembleDebug

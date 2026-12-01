@@ -1,0 +1,133 @@
+
+Welcome to Gradle 8.11.1!
+
+Here are the highlights of this release:
+ - Parallel load and store for Configuration Cache
+ - Java compilation errors at the end of the build output
+ - Consolidated report for warnings and deprecations
+
+For more details see https://docs.gradle.org/8.11.1/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.11.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :app
+WARNING: The option setting 'android.defaults.buildfeatures.buildconfig=true' is deprecated.
+The current default is 'false'.
+It will be removed in version 9.0 of the Android Gradle plugin.
+To keep using this feature, add the following to your module-level build.gradle files:
+    android.buildFeatures.buildConfig = true
+or from Android Studio, click: `Refactor` > `Migrate BuildConfig to Gradle Build Files`.
+
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateDebugBuildConfig FROM-CACHE
+> Task :app:generateDebugResValues FROM-CACHE
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources FROM-CACHE
+> Task :app:mergeDebugResources FROM-CACHE
+> Task :app:packageDebugResources FROM-CACHE
+> Task :app:parseDebugLocalResources FROM-CACHE
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug FROM-CACHE
+> Task :app:processDebugMainManifest FROM-CACHE
+> Task :app:processDebugManifest FROM-CACHE
+> Task :app:processDebugManifestForPackage FROM-CACHE
+> Task :app:processDebugResources FROM-CACHE
+> Task :app:compileDebugKotlin FROM-CACHE
+> Task :app:javaPreCompileDebug FROM-CACHE
+> Task :app:compileDebugJavaWithJavac FROM-CACHE
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets FROM-CACHE
+> Task :app:desugarDebugFileDependencies FROM-CACHE
+> Task :app:dexBuilderDebug FROM-CACHE
+> Task :app:mergeDebugGlobalSynthetics FROM-CACHE
+> Task :app:processDebugJavaRes
+> Task :app:checkDebugDuplicateClasses
+> Task :app:configureCMakeDebug[arm64-v8a]
+> Task :app:mergeDebugJavaResource
+> Task :app:mergeExtDexDebug FROM-CACHE
+> Task :app:mergeLibDexDebug FROM-CACHE
+> Task :app:mergeProjectDexDebug FROM-CACHE
+> Task :app:buildCMakeDebug[arm64-v8a]
+> Task :app:configureCMakeDebug[armeabi-v7a]
+> Task :app:buildCMakeDebug[armeabi-v7a]
+> Task :app:configureCMakeDebug[x86_64]
+> Task :app:buildCMakeDebug[x86_64]
+> Task :app:mergeDebugJniLibFolders
+> Task :app:mergeDebugNativeLibs
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:stripDebugDebugSymbols
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+
+BUILD SUCCESSFUL in 13s
+43 actionable tasks: 22 executed, 21 from cache
+== APK: app/build/outputs/apk/debug/app-debug.apk
+-rw-r--r-- 1 runner runner 33093533 Dec  1 07:28 app/build/outputs/apk/debug/app-debug.apk
+ 44710012  1981-01-01 01:01   classes.dex
+   218304  1981-01-01 01:01   classes10.dex
+    20176  1981-01-01 01:01   classes11.dex
+    39436  1981-01-01 01:01   classes12.dex
+   211976  1981-01-01 01:01   classes13.dex
+ 12912204  1981-01-01 01:01   classes14.dex
+   447536  1981-01-01 01:01   classes15.dex
+    39392  1981-01-01 01:01   classes2.dex
+    87720  1981-01-01 01:01   classes3.dex
+    89304  1981-01-01 01:01   classes4.dex
+    99572  1981-01-01 01:01   classes5.dex
+    97488  1981-01-01 01:01   classes6.dex
+    25404  1981-01-01 01:01   classes7.dex
+   116652  1981-01-01 01:01   classes8.dex
+   145176  1981-01-01 01:01   classes9.dex
+    10096  1981-01-01 01:01   lib/arm64-v8a/libandroidx.graphics.path.so
+  1292896  1981-01-01 01:01   lib/arm64-v8a/libc++_shared.so
+     7112  1981-01-01 01:01   lib/arm64-v8a/libdatastore_shared_counter.so
+    42504  1981-01-01 01:01   lib/arm64-v8a/libshadowgram_td.so
+ 33961360  1981-01-01 01:01   lib/arm64-v8a/libtdjson.so
+     7252  1981-01-01 01:01   lib/armeabi-v7a/libandroidx.graphics.path.so
+   872872  1981-01-01 01:01   lib/armeabi-v7a/libc++_shared.so
+     4416  1981-01-01 01:01   lib/armeabi-v7a/libdatastore_shared_counter.so
+     9272  1981-01-01 01:01   lib/armeabi-v7a/libshadowgram_td.so
+    10760  1981-01-01 01:01   lib/x86_64/libandroidx.graphics.path.so
+  1252080  1981-01-01 01:01   lib/x86_64/libc++_shared.so
+     6224  1981-01-01 01:01   lib/x86_64/libdatastore_shared_counter.so
+    41216  1981-01-01 01:01   lib/x86_64/libshadowgram_td.so
+   417580  1981-01-01 01:01   resources.arsc
+OK   lib/arm64-v8a/libtdjson.so
+OK   lib/arm64-v8a/libshadowgram_td.so
+OK   lib/arm64-v8a/libc++_shared.so
+package: name='com.draniktt.shadowgram' versionCode='3' versionName='1.0.2' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+minSdkVersion:'24'
+targetSdkVersion:'35'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='android.permission.VIBRATE'
+uses-permission: name='android.permission.POST_NOTIFICATIONS'
+uses-permission: name='com.draniktt.shadowgram.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+application-label:'Shadowgram'
+application-label-af:'Shadowgram'
+application-label-am:'Shadowgram'
+application-label-ar:'Shadowgram'
+application-label-as:'Shadowgram'
+application-label-az:'Shadowgram'
+application-label-be:'Shadowgram'
+application-label-bg:'Shadowgram'
+application-label-bn:'Shadowgram'
+application-label-bs:'Shadowgram'
+application-label-ca:'Shadowgram'
+application-label-cs:'Shadowgram'
+application-label-da:'Shadowgram'
+application-label-de:'Shadowgram'
+application-label-el:'Shadowgram'
+application-label-en-AU:'Shadowgram'
+application-label-en-CA:'Shadowgram'
