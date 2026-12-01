@@ -38,43 +38,1176 @@ Or undo this operation with:
 Turn off this advice by setting config variable advice.detachedHead to false
 
 ==> Building OpenSSL (android-arm64) for arm64-v8a
-/usr/bin/perl "-I." "-Mconfigdata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/include/openssl/lhash.h.in > include/openssl/lhash.h
-/usr/bin/perl "-I." "-Mconfigdata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/include/openssl/ocsp.h.in > include/openssl/ocsp.h
-/usr/bin/perl "-I." "-Mconfigdata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/include/openssl/opensslv.h.in > include/openssl/opensslv.h
-/usr/bin/perl "-I." "-Mconfigdata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/include/openssl/pkcs12.h.in > include/openssl/pkcs12.h
-/usr/bin/perl "-I." "-Mconfigdata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/include/openssl/pkcs7.h.in > include/openssl/pkcs7.h
-/usr/bin/perl "-I." "-Mconfigdata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/include/openssl/safestack.h.in > include/openssl/safestack.h
-/usr/bin/perl "-I." "-Mconfigdata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/include/openssl/srp.h.in > include/openssl/srp.h
-/usr/bin/perl "-I." "-Mconfigdata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/include/openssl/ssl.h.in > include/openssl/ssl.h
-/usr/bin/perl "-I." "-Mconfigdata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/include/openssl/ui.h.in > include/openssl/ui.h
-/usr/bin/perl "-I." "-Mconfigdata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/include/openssl/x509.h.in > include/openssl/x509.h
-/usr/bin/perl "-I." "-Mconfigdata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/include/openssl/x509_acert.h.in > include/openssl/x509_acert.h
-/usr/bin/perl "-I." "-Mconfigdata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/include/openssl/x509_vfy.h.in > include/openssl/x509_vfy.h
-/usr/bin/perl "-I." "-Mconfigdata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/include/openssl/x509v3.h.in > include/openssl/x509v3.h
-/usr/bin/perl "-I." "-Mconfigdata" "-Mbuilddata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/exporters/pkg-config/libcrypto.pc.in > libcrypto.pc
-/usr/bin/perl "-I." "-Mconfigdata" "-Mbuilddata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/exporters/pkg-config/libssl.pc.in > libssl.pc
-/usr/bin/perl "-I." "-Mconfigdata" "-Mbuilddata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/exporters/cmake/OpenSSLConfig.cmake.in > OpenSSLConfig.cmake
-/usr/bin/perl "-I." "-Mconfigdata" "-Minstalldata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/exporters/cmake/OpenSSLConfig.cmake.in > exporters/OpenSSLConfig.cmake
-/usr/bin/perl "-I." "-Mconfigdata" "-Minstalldata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/exporters/pkg-config/libcrypto.pc.in > exporters/libcrypto.pc
-/usr/bin/perl "-I." "-Mconfigdata" "-Minstalldata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/exporters/pkg-config/libssl.pc.in > exporters/libssl.pc
-/usr/bin/perl "-I." "-Mconfigdata" "-Mbuilddata" "-Mbuilddata" "-Mbuilddata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/exporters/pkg-config/openssl.pc.in > openssl.pc
-/usr/bin/perl "-I." "-Mconfigdata" "-Mconfigdata" "-Mbuilddata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/exporters/cmake/OpenSSLConfigVersion.cmake.in > OpenSSLConfigVersion.cmake
-/usr/bin/perl "-I." "-Mconfigdata" "-Mconfigdata" "-Minstalldata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/exporters/cmake/OpenSSLConfigVersion.cmake.in > exporters/OpenSSLConfigVersion.cmake
-/usr/bin/perl "-I." "-Mconfigdata" "-Mconfigdata" "-Mconfigdata" "-Minstalldata" "../openssl/util/dofile.pl" "-oMakefile" ../openssl/exporters/pkg-config/openssl.pc.in > exporters/openssl.pc
-"make" depend && "make" _build_sw
-make[1]: Entering directory '/home/runner/work/_temp/tdlib-build/openssl-build-arm64-v8a'
-make[1]: Leaving directory '/home/runner/work/_temp/tdlib-build/openssl-build-arm64-v8a'
-make[1]: Entering directory '/home/runner/work/_temp/tdlib-build/openssl-build-arm64-v8a'
-aarch64-linux-android24-clang  -I. -Iinclude -Iapps/include -I../openssl -I../openssl/include -I../openssl/apps/include  -fPIC -pthread -Wa,--noexecstack -Qunused-arguments -Wall -O3 -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSLDIR="\"/home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/ssl\"" -DENGINESDIR="\"/home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/lib/engines-3\"" -DMODULESDIR="\"/home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/lib/ossl-modules\"" -DOPENSSL_BUILDING_OPENSSL -DNDEBUG -D__ANDROID_API__=24 -MMD -MF apps/lib/libapps-lib-app_libctx.d.tmp -c -o apps/lib/libapps-lib-app_libctx.o ../openssl/apps/lib/app_libctx.c
-aarch64-linux-android24-clang  -I. -Iinclude -Iapps/include -I../openssl -I../openssl/include -I../openssl/apps/include  -fPIC -pthread -Wa,--noexecstack -Qunused-arguments -Wall -O3 -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSLDIR="\"/home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/ssl\"" -DENGINESDIR="\"/home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/lib/engines-3\"" -DMODULESDIR="\"/home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/lib/ossl-modules\"" -DOPENSSL_BUILDING_OPENSSL -DNDEBUG -D__ANDROID_API__=24 -MMD -MF apps/lib/libapps-lib-app_params.d.tmp -c -o apps/lib/libapps-lib-app_params.o ../openssl/apps/lib/app_params.c
-aarch64-linux-android24-clang  -I. -Iinclude -Iapps/include -I../openssl -I../openssl/include -I../openssl/apps/include  -fPIC -pthread -Wa,--noexecstack -Qunused-arguments -Wall -O3 -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSLDIR="\"/home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/ssl\"" -DENGINESDIR="\"/home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/lib/engines-3\"" -DMODULESDIR="\"/home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/lib/ossl-modules\"" -DOPENSSL_BUILDING_OPENSSL -DNDEBUG -D__ANDROID_API__=24 -MMD -MF apps/lib/libapps-lib-app_provider.d.tmp -c -o apps/lib/libapps-lib-app_provider.o ../openssl/apps/lib/app_provider.c
-/bin/sh: 1: aarch64-linux-android24-clang: not found
-make[1]: *** [Makefile:4391: apps/lib/libapps-lib-app_libctx.o] Error 127
-make[1]: *** Waiting for unfinished jobs....
-/bin/sh: 1: aarch64-linux-android24-clang: not found
-make[1]: *** [Makefile:4399: apps/lib/libapps-lib-app_params.o] Error 127
-/bin/sh: 1: aarch64-linux-android24-clang: not found
-make[1]: *** [Makefile:4407: apps/lib/libapps-lib-app_provider.o] Error 127
-make[1]: Leaving directory '/home/runner/work/_temp/tdlib-build/openssl-build-arm64-v8a'
-make: *** [Makefile:2509: build_sw] Error 2
-make: Leaving directory '/home/runner/work/_temp/tdlib-build/openssl-build-arm64-v8a'
+==> OpenSSL for arm64-v8a installed into /home/runner/work/_temp/tdlib-build/openssl-arm64-v8a
+==> Building TDLib for arm64-v8a (OpenSSL: /home/runner/work/_temp/tdlib-build/openssl-arm64-v8a)
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:154 (include)
+  CMakeLists.txt:3 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /usr/local/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:154 (include)
+  CMakeLists.txt:3 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  CMakeLists.txt:3 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- The CXX compiler identification is Clang 18.0.1
+-- The C compiler identification is Clang 18.0.1
+-- Detecting CXX compiler ABI info
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-39R1vt/CMakeLists.txt:6 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-39R1vt/CMakeLists.txt:6 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/local/lib/android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting C compiler ABI info
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-McI485/CMakeLists.txt:6 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-McI485/CMakeLists.txt:6 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/local/lib/android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/bin/clang - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Could NOT find ccache (this is NOT an error)
+-- Found OpenSSL: /home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/lib/libcrypto.a (found version "3.5.9")
+-- Found OpenSSL: /home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/include /home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/lib/libssl.a;/home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/lib/libcrypto.a
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-6uaoOl/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-6uaoOl/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Check if compiler accepts -pthread
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-21nmLb/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-21nmLb/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Check if compiler accepts -pthread - yes
+-- Found Threads: TRUE
+-- Performing Test HAVE_STD17
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-L7U10W/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-L7U10W/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_STD17 - Success
+-- Performing Test HAVE_CXX_FLAG_WALL
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Rm0zV6/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Rm0zV6/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WALL - Success
+-- Performing Test HAVE_CXX_FLAG_WEXTRA
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-1r4thh/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-1r4thh/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WEXTRA - Success
+-- Performing Test HAVE_CXX_FLAG_FLTO_ODR_TYPE_MERGING
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-VYsOAE/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-VYsOAE/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_FLTO_ODR_TYPE_MERGING - Failed
+-- Performing Test HAVE_CXX_FLAG_QUNUSED_ARGUMENTS
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Rqlh2G/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Rqlh2G/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_QUNUSED_ARGUMENTS - Success
+-- Performing Test HAVE_CXX_FLAG_WALLOC_ZERO
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-krD0gp/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-krD0gp/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WALLOC_ZERO - Failed
+-- Performing Test HAVE_CXX_FLAG_WCXX17_COMPAT_PEDANTIC
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-QS4S4w/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-QS4S4w/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WCXX17_COMPAT_PEDANTIC - Success
+-- Performing Test HAVE_CXX_FLAG_WCAST_QUAL
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-KboWcO/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-KboWcO/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WCAST_QUAL - Success
+-- Performing Test HAVE_CXX_FLAG_WCONVERSION
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-ujSR6z/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-ujSR6z/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WCONVERSION - Success
+-- Performing Test HAVE_CXX_FLAG_WDEPRECATED
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-NLNaPM/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-NLNaPM/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WDEPRECATED - Success
+-- Performing Test HAVE_CXX_FLAG_WDUPLICATED_BRANCHES
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-8RpZLL/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-8RpZLL/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WDUPLICATED_BRANCHES - Failed
+-- Performing Test HAVE_CXX_FLAG_WDUPLICATED_COND
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-QZStwk/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-QZStwk/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WDUPLICATED_COND - Failed
+-- Performing Test HAVE_CXX_FLAG_WIMPLICIT_FALLTHROUGH_2
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-bMg5F3/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-bMg5F3/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WIMPLICIT_FALLTHROUGH_2 - Failed
+-- Performing Test HAVE_CXX_FLAG_WLOGICAL_OP
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-ofNRtn/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-ofNRtn/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WLOGICAL_OP - Failed
+-- Performing Test HAVE_CXX_FLAG_WPSABI
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-WQemWP/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-WQemWP/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WPSABI - Success
+-- Performing Test HAVE_CXX_FLAG_WSIGN_CONVERSION
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-hfLCXG/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-hfLCXG/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WSIGN_CONVERSION - Success
+-- Performing Test HAVE_CXX_FLAG_WTAUTOLOGICAL_COMPARE
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-IF5raH/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-IF5raH/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WTAUTOLOGICAL_COMPARE - Success
+-- Performing Test HAVE_CXX_FLAG_WUNKNOWN_WARNING_OPTION
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-lWByd9/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-lWByd9/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WUNKNOWN_WARNING_OPTION - Success
+-- Performing Test HAVE_CXX_FLAG_WUNUSED_COMMAND_LINE_ARGUMENT
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-pzsrB6/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-pzsrB6/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WUNUSED_COMMAND_LINE_ARGUMENT - Success
+-- Performing Test HAVE_CXX_FLAG_WUNUSED_PARAMETER
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-GoTlTS/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-GoTlTS/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WUNUSED_PARAMETER - Success
+-- Performing Test HAVE_CXX_FLAG_WNON_VIRTUAL_DTOR
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-T5dtAa/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-T5dtAa/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WNON_VIRTUAL_DTOR - Success
+-- Performing Test HAVE_CXX_FLAG_WODR
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-9VY20I/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-9VY20I/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WODR - Success
+-- Performing Test HAVE_CXX_FLAG_WPOINTER_ARITH
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-3H1VKd/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-3H1VKd/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WPOINTER_ARITH - Success
+-- Performing Test HAVE_CXX_FLAG_WSIGN_COMPARE
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-xHlBQH/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-xHlBQH/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WSIGN_COMPARE - Success
+-- Performing Test HAVE_CXX_FLAG_WUNUSED_MEMBER_FUNCTION
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-VOS4to/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-VOS4to/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WUNUSED_MEMBER_FUNCTION - Success
+-- Performing Test HAVE_CXX_FLAG_WUNUSED_PRIVATE_FIELD
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-4B5Lz4/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-4B5Lz4/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WUNUSED_PRIVATE_FIELD - Success
+-- Performing Test HAVE_CXX_FLAG_WVLA
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-tipf1P/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-tipf1P/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_WVLA - Success
+-- Performing Test HAVE_CXX_FLAG_FNO_UNWIND_TABLES
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Vq0jk5/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-Vq0jk5/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_FNO_UNWIND_TABLES - Success
+-- Performing Test HAVE_CXX_FLAG_FNO_ASYNCHRONOUS_UNWIND_TABLES
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-dP7jiJ/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-dP7jiJ/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test HAVE_CXX_FLAG_FNO_ASYNCHRONOUS_UNWIND_TABLES - Success
+-- Git state: b29c8c09a51ca05c7e74b075be5a275c597a0e32
+-- Found ZLIB: /usr/local/lib/android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/24/libz.so (found version "1.3.0.1")
+-- Found ZLIB: /usr/local/lib/android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include /usr/local/lib/android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/24/libz.so
+-- Performing Test ATOMICS_FOUND
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-vyT4SQ/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-vyT4SQ/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test ATOMICS_FOUND - Success
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-JGdjrS/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-JGdjrS/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-QvAzjT/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-QvAzjT/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-BXGtIw/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android-legacy.toolchain.cmake:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /usr/local/lib/android/sdk/ndk/27.0.12077973/build/cmake/android.toolchain.cmake:55 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/4.5.1/CMakeSystem.cmake:8 (include)
+  /home/runner/work/_temp/tdlib-build/build-arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-BXGtIw/CMakeLists.txt:7 (project)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+-- Configuring done (2.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/runner/work/_temp/tdlib-build/build-arm64-v8a
+[1/611] 
+[2/611] 
+[3/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/Clocks.cpp.o
+[4/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/MemoryMapping.cpp.o
+[5/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/platform.cpp.o
+[6/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/FileFd.cpp.o
+[7/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/PollFlags.cpp.o
+[8/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/IPAddress.cpp.o
+[9/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/rlimit.cpp.o
+[10/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/path.cpp.o
+[11/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/ServerSocketFd.cpp.o
+[12/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/signals.cpp.o
+[13/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/sleep.cpp.o
+[14/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/stacktrace.cpp.o
+[15/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/SocketFd.cpp.o
+[16/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/Stat.cpp.o
+[17/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/StdStreams.cpp.o
+[18/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/thread_local.cpp.o
+[19/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/wstring_convert.cpp.o
+[20/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/UdpSocketFd.cpp.o
+[21/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/EventFdBsd.cpp.o
+[22/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/uname.cpp.o
+[23/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/EventFdWindows.cpp.o
+[24/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/Iocp.cpp.o
+[25/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/KQueue.cpp.o
+[26/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/user.cpp.o
+[27/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/Poll.cpp.o
+[28/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/Select.cpp.o
+[29/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/Epoll.cpp.o
+[30/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/EventFdLinux.cpp.o
+[31/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/WineventPoll.cpp.o
+[32/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/generate/auto/mime_type_to_extension.cpp.o
+FAILED: [code=1] tdutils/CMakeFiles/tdutils.dir/generate/auto/mime_type_to_extension.cpp.o 
+/usr/local/lib/android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/usr/local/lib/android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/linux-x86_64/sysroot -D_FILE_OFFSET_BITS=64 -D_GNU_SOURCE -D__gnu_inline__="" -Dregister="" -I/home/runner/work/_temp/tdlib-build/td/tdutils -I/home/runner/work/_temp/tdlib-build/build-arm64-v8a/tdutils -isystem /home/runner/work/_temp/tdlib-build/openssl-arm64-v8a/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -pthread -std=c++17 -fno-omit-frame-pointer -fno-exceptions -fno-rtti -ffunction-sections -fdata-sections -Wall -Wextra -Qunused-arguments -Wc++17-compat-pedantic -Wcast-qual -Wconversion -Wdeprecated -Wno-psabi -Wno-sign-conversion -Wno-tautological-compare -Wno-unknown-warning-option -Wno-unused-command-line-argument -Wno-unused-parameter -Wnon-virtual-dtor -Wodr -Wpointer-arith -Wsign-compare -Wunused-member-function -Wunused-private-field -Wvla -fno-unwind-tables -fno-asynchronous-unwind-tables -O3 -DNDEBUG  -fPIC  -Wno-conversion -MD -MT tdutils/CMakeFiles/tdutils.dir/generate/auto/mime_type_to_extension.cpp.o -MF tdutils/CMakeFiles/tdutils.dir/generate/auto/mime_type_to_extension.cpp.o.d -o tdutils/CMakeFiles/tdutils.dir/generate/auto/mime_type_to_extension.cpp.o -c /home/runner/work/_temp/tdlib-build/td/tdutils/generate/auto/mime_type_to_extension.cpp
+clang++: error: no such file or directory: '/home/runner/work/_temp/tdlib-build/td/tdutils/generate/auto/mime_type_to_extension.cpp'
+clang++: error: no input files
+[33/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/NativeFd.cpp.o
+[34/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/ThreadIdGuard.cpp.o
+[35/611] Building CXX object tdutils/CMakeFiles/tdutils.dir/td/utils/port/detail/ThreadPthread.cpp.o
+ninja: build stopped: subcommand failed.
