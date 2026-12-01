@@ -70,13 +70,13 @@ or from Android Studio, click: `Refactor` > `Migrate BuildConfig to Gradle Build
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
 
-BUILD SUCCESSFUL in 13s
+BUILD SUCCESSFUL in 17s
 43 actionable tasks: 22 executed, 21 from cache
 == APK: app/build/outputs/apk/debug/app-debug.apk
--rw-r--r-- 1 runner runner 33093533 Dec  1 07:28 app/build/outputs/apk/debug/app-debug.apk
+-rw-r--r-- 1 runner runner 33098625 Dec  1 08:09 app/build/outputs/apk/debug/app-debug.apk
  44710012  1981-01-01 01:01   classes.dex
    218304  1981-01-01 01:01   classes10.dex
-    20176  1981-01-01 01:01   classes11.dex
+    21508  1981-01-01 01:01   classes11.dex
     39436  1981-01-01 01:01   classes12.dex
    211976  1981-01-01 01:01   classes13.dex
  12912204  1981-01-01 01:01   classes14.dex
@@ -85,9 +85,9 @@ BUILD SUCCESSFUL in 13s
     87720  1981-01-01 01:01   classes3.dex
     89304  1981-01-01 01:01   classes4.dex
     99572  1981-01-01 01:01   classes5.dex
-    97488  1981-01-01 01:01   classes6.dex
+    97828  1981-01-01 01:01   classes6.dex
     25404  1981-01-01 01:01   classes7.dex
-   116652  1981-01-01 01:01   classes8.dex
+   124692  1981-01-01 01:01   classes8.dex
    145176  1981-01-01 01:01   classes9.dex
     10096  1981-01-01 01:01   lib/arm64-v8a/libandroidx.graphics.path.so
   1292896  1981-01-01 01:01   lib/arm64-v8a/libc++_shared.so
@@ -106,7 +106,7 @@ BUILD SUCCESSFUL in 13s
 OK   lib/arm64-v8a/libtdjson.so
 OK   lib/arm64-v8a/libshadowgram_td.so
 OK   lib/arm64-v8a/libc++_shared.so
-package: name='com.draniktt.shadowgram' versionCode='3' versionName='1.0.2' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+package: name='com.draniktt.shadowgram' versionCode='4' versionName='1.0.3' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
 minSdkVersion:'24'
 targetSdkVersion:'35'
 uses-permission: name='android.permission.INTERNET'
