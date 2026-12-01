@@ -50,6 +50,7 @@ import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.put
 import java.io.File
 import java.util.Locale
+import java.util.concurrent.atomic.AtomicBoolean
 
 /**
  * The single source of truth for everything Telegram-related.
@@ -113,8 +114,13 @@ class TelegramRepository(
     /** Ids deleted from this device: they must really disappear, unlike messages deleted by others. */
     private val ownDeletions = mutableSetOf<Long>()
 
-    /** `setTdlibParameters` is accepted by TDLib only once per client. */
-    private var tdlibParametersSent = false
+    /**
+     * `setTdlibParameters` is accepted by TDLib only once per client, and both
+     * the update and the watchdog may try to send it at the same time — the
+     * loser gets "Unexpected setTdlibParameters". The flag is raised before the
+     * request is awaited, so at most one caller can ever send it.
+     */
+    private val tdlibParametersRequested = AtomicBoolean(false)
 
     val chatList: StateFlow<List<ChatSummary>> =
         combine(_chats, settings.values) { chats, values -> sortChats(chats.values, values, groups = false) }
@@ -163,7 +169,7 @@ class TelegramRepository(
                     state is AuthState.WaitTdlibParameters ||
                     state is AuthState.Failed
                 if (!waiting) return@launch
-                if (state is AuthState.WaitTdlibParameters && tdlibParametersSent) {
+                if (state is AuthState.WaitTdlibParameters && tdlibParametersRequested.get()) {
                     delay(1_500)
                     return@repeat
                 }
@@ -191,7 +197,19 @@ class TelegramRepository(
 
     private fun reportAuthorizationFailure(error: Throwable) {
         Log.e(TAG, "authorization failed", error)
-        _error.value = error.message ?: error.javaClass.simpleName
+        val message = error.message ?: error.javaClass.simpleName
+        // A duplicate setTdlibParameters is harmless: the first call already put
+        // the client into the right state, so do not scare the user with it.
+        if (message.contains("setTdlibParameters", ignoreCase = true)) return
+        _error.value = message
+    }
+
+    /** Switches the auth screen and forgets errors that belonged to the previous one. */
+    private fun setAuthState(state: AuthState) {
+        if (_auth.value::class != state::class) {
+            _error.value = null
+        }
+        _auth.value = state
     }
 
     fun destroy() {
@@ -657,57 +675,68 @@ class TelegramRepository(
     private suspend fun handleAuthorizationState(state: JsonObject) {
         when (state.type()) {
             "authorizationStateWaitTdlibParameters" -> {
-                _auth.value = AuthState.WaitTdlibParameters
-                if (tdlibParametersSent) return
-                rootDir.mkdirs()
-                File(rootDir, "account-$accountId/db").mkdirs()
-                File(rootDir, "account-$accountId/files").mkdirs()
-                send(
-                    tdRequest("setTdlibParameters") {
-                        put("use_test_dc", false)
-                        put("database_directory", File(rootDir, "account-$accountId/db").absolutePath)
-                        put("files_directory", File(rootDir, "account-$accountId/files").absolutePath)
-                        put("database_encryption_key", "")
-                        put("use_file_database", true)
-                        put("use_chat_info_database", true)
-                        put("use_message_database", true)
-                        put("use_secret_chats", true)
-                        put("api_id", apiId)
-                        put("api_hash", apiHash)
-                        put("system_language_code", Locale.getDefault().language.ifBlank { "en" })
-                        put("device_model", Build.MODEL ?: "Android")
-                        put("system_version", "Android ${Build.VERSION.RELEASE}")
-                        put("application_version", BuildConfig.VERSION_NAME)
-                    },
-                )
-                tdlibParametersSent = true
+                setAuthState(AuthState.WaitTdlibParameters)
+                // The update and the watchdog can land here together; TDLib
+                // rejects the second request ("Unexpected setTdlibParameters"),
+                // so the flag is raised before the first one is awaited.
+                if (!tdlibParametersRequested.compareAndSet(false, true)) return
+                val databaseDir = File(rootDir, "account-$accountId/db")
+                val filesDir = File(rootDir, "account-$accountId/files")
+                databaseDir.mkdirs()
+                filesDir.mkdirs()
+                try {
+                    send(
+                        tdRequest("setTdlibParameters") {
+                            put("use_test_dc", false)
+                            put("database_directory", databaseDir.absolutePath)
+                            put("files_directory", filesDir.absolutePath)
+                            put("database_encryption_key", "")
+                            put("use_file_database", true)
+                            put("use_chat_info_database", true)
+                            put("use_message_database", true)
+                            put("use_secret_chats", true)
+                            put("api_id", apiId)
+                            put("api_hash", apiHash)
+                            put("system_language_code", Locale.getDefault().language.ifBlank { "en" })
+                            put("device_model", Build.MODEL ?: "Android")
+                            put("system_version", "Android ${Build.VERSION.RELEASE}")
+                            put("application_version", BuildConfig.VERSION_NAME)
+                        },
+                    )
+                } catch (error: Throwable) {
+                    // Let the watchdog retry, but never two requests at once.
+                    tdlibParametersRequested.set(false)
+                    throw error
+                }
             }
 
-            "authorizationStateWaitPhoneNumber" -> _auth.value = AuthState.WaitPhoneNumber
+            "authorizationStateWaitPhoneNumber" -> setAuthState(AuthState.WaitPhoneNumber)
 
-            "authorizationStateWaitCode" -> _auth.value = AuthState.WaitCode(
-                state.obj("code_info")?.string("phone_number"),
+            "authorizationStateWaitCode" -> setAuthState(
+                AuthState.WaitCode(state.obj("code_info")?.string("phone_number")),
             )
 
-            "authorizationStateWaitPassword" -> _auth.value = AuthState.WaitPassword(
-                hint = state.string("password_hint")?.takeIf { it.isNotBlank() },
-                hasRecovery = state.booleanOr("has_recovery_email_address"),
+            "authorizationStateWaitPassword" -> setAuthState(
+                AuthState.WaitPassword(
+                    hint = state.string("password_hint")?.takeIf { it.isNotBlank() },
+                    hasRecovery = state.booleanOr("has_recovery_email_address"),
+                ),
             )
 
-            "authorizationStateWaitRegistration" -> _auth.value = AuthState.WaitRegistration
+            "authorizationStateWaitRegistration" -> setAuthState(AuthState.WaitRegistration)
 
-            "authorizationStateWaitOtherDeviceConfirmation" -> _auth.value = AuthState.WaitOtherDevice
+            "authorizationStateWaitOtherDeviceConfirmation" -> setAuthState(AuthState.WaitOtherDevice)
 
             "authorizationStateReady" -> {
-                _auth.value = AuthState.Ready
+                setAuthState(AuthState.Ready)
                 onAuthorized()
             }
 
             "authorizationStateLoggingOut" -> Unit
 
-            "authorizationStateClosing" -> _auth.value = AuthState.Closed(null)
+            "authorizationStateClosing" -> setAuthState(AuthState.Closed(null))
 
-            "authorizationStateClosed" -> _auth.value = AuthState.Closed(null)
+            "authorizationStateClosed" -> setAuthState(AuthState.Closed(null))
 
             else -> Unit
         }
