@@ -24,6 +24,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.GenericShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
@@ -31,6 +32,7 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Send
 import androidx.compose.material.icons.filled.AttachFile
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.DoneAll
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.VisibilityOff
@@ -54,8 +56,15 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.geometry.RoundRect
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.platform.LocalClipboardManager
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
@@ -152,7 +161,16 @@ fun ChatScreen(
             onOpenProfile = onOpenProfile,
         )
 
-        Box(Modifier.weight(1f).fillMaxWidth()) {
+        Box(
+            Modifier
+                .weight(1f)
+                .fillMaxWidth()
+                .background(
+                    Brush.verticalGradient(
+                        listOf(TgTheme.colors.wallpaperTop, TgTheme.colors.wallpaperBottom),
+                    ),
+                ),
+        ) {
             if (chatItems.isEmpty()) {
                 Column(
                     Modifier.fillMaxSize(),
@@ -178,6 +196,7 @@ fun ChatScreen(
                                 shownName = if (item.value.isOutgoing) strings.you else repository.senderName(item.value),
                                 showAuthor = chat?.kind == ChatKind.Group || chat?.kind == ChatKind.Channel,
                                 imagePath = files[imageFileId(item.value)],
+                                showTail = index == 0 || !sameGroup(chatItems[index - 1], item),
                                 onLongClick = { selected = item.value },
                                 onDownload = { imageFileId(item.value)?.let(repository::downloadFile) },
                             )
@@ -187,16 +206,20 @@ fun ChatScreen(
             }
         }
 
-        DividerLine()
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .background(TgTheme.colors.secondaryBackground)
-                .padding(horizontal = 6.dp, vertical = 6.dp),
+                .background(TgTheme.colors.header)
+                .padding(start = 4.dp, end = 8.dp, top = 6.dp, bottom = 6.dp),
             verticalAlignment = Alignment.Bottom,
         ) {
-            IconButton(onClick = { photoPicker.launch("image/*") }) {
-                Icon(Icons.Filled.AttachFile, contentDescription = strings.attachPhoto, tint = TgTheme.colors.textSecondary)
+            IconButton(onClick = { photoPicker.launch("image/*") }, modifier = Modifier.size(44.dp)) {
+                Icon(
+                    Icons.Filled.AttachFile,
+                    contentDescription = strings.attachPhoto,
+                    tint = TgTheme.colors.textSecondary,
+                    modifier = Modifier.size(22.dp),
+                )
             }
             OutlinedTextField(
                 value = input,
@@ -204,31 +227,38 @@ fun ChatScreen(
                     input = it
                     repository.sendTyping(chatId)
                 },
-                placeholder = { Text(strings.sendMessageHint) },
+                placeholder = { Text(strings.sendMessageHint, color = TgTheme.colors.textSecondary) },
                 maxLines = 5,
                 shape = RoundedCornerShape(20.dp),
                 keyboardOptions = KeyboardOptions(imeAction = ImeAction.Default),
                 colors = OutlinedTextFieldDefaults.colors(
-                    focusedBorderColor = TgTheme.colors.accent,
-                    unfocusedBorderColor = TgTheme.colors.divider,
-                    focusedContainerColor = TgTheme.colors.surface,
-                    unfocusedContainerColor = TgTheme.colors.surface,
+                    focusedBorderColor = Color.Transparent,
+                    unfocusedBorderColor = Color.Transparent,
+                    focusedContainerColor = TgTheme.colors.secondaryBackground,
+                    unfocusedContainerColor = TgTheme.colors.secondaryBackground,
                 ),
                 modifier = Modifier
                     .weight(1f)
-                    .heightIn(min = 44.dp),
+                    .heightIn(min = 42.dp),
             )
-            IconButton(
-                onClick = {
-                    repository.sendText(chatId, input)
-                    input = ""
-                },
-                enabled = input.isNotBlank(),
+            val canSend = input.isNotBlank()
+            Box(
+                modifier = Modifier
+                    .padding(start = 6.dp)
+                    .size(44.dp)
+                    .clip(CircleShape)
+                    .background(if (canSend) TgTheme.colors.accent else Color.Transparent)
+                    .clickable(enabled = canSend) {
+                        repository.sendText(chatId, input)
+                        input = ""
+                    },
+                contentAlignment = Alignment.Center,
             ) {
                 Icon(
                     Icons.AutoMirrored.Filled.Send,
                     contentDescription = strings.sendMessageHint,
-                    tint = if (input.isNotBlank()) TgTheme.colors.accent else TgTheme.colors.textSecondary,
+                    tint = if (canSend) Color.White else TgTheme.colors.textSecondary,
+                    modifier = Modifier.size(22.dp),
                 )
             }
         }
@@ -412,6 +442,16 @@ private fun DaySeparator(label: String) {
     }
 }
 
+/** Two messages belong to one visual group when they are from the same side and close in time. */
+private fun sameGroup(previous: ChatItem, current: ChatItem.Message): Boolean {
+    if (previous !is ChatItem.Message) return false
+    val a = previous.value
+    val b = current.value
+    return a.isOutgoing == b.isOutgoing &&
+        a.senderName == b.senderName &&
+        kotlin.math.abs(a.date - b.date) <= 300
+}
+
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
 private fun MessageRow(
@@ -420,33 +460,49 @@ private fun MessageRow(
     shownName: String,
     showAuthor: Boolean,
     imagePath: String?,
+    showTail: Boolean,
     onLongClick: () -> Unit,
     onDownload: () -> Unit,
 ) {
     val strings = LocalStrings.current
     val outgoing = message.isOutgoing
+    val shape = bubbleShape(outgoing = outgoing, withTail = showTail)
+    val metadataColor = if (outgoing) {
+        TgTheme.colors.bubbleOutText.copy(alpha = 0.85f)
+    } else {
+        TgTheme.colors.textSecondary
+    }
+
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .padding(vertical = 2.dp),
+            .padding(vertical = 1.dp),
         horizontalArrangement = if (outgoing) Arrangement.End else Arrangement.Start,
     ) {
         Column(
             modifier = Modifier
-                .widthIn(max = 300.dp)
-                .clip(bubbleShape(outgoing))
+                .widthIn(max = 320.dp)
+                .shadow(elevation = 0.5.dp, shape = shape)
+                .clip(shape)
                 .background(if (outgoing) TgTheme.colors.bubbleOut else TgTheme.colors.bubbleIn)
                 .combinedClickable(onClick = {}, onLongClick = onLongClick)
-                .padding(horizontal = 10.dp, vertical = 6.dp),
+                .padding(
+                    start = if (!outgoing && showTail) 18.dp else 12.dp,
+                    end = if (outgoing && showTail) 18.dp else 12.dp,
+                    top = 7.dp,
+                    bottom = 5.dp,
+                ),
         ) {
             if (showAuthor && !outgoing) {
                 Text(
                     text = shownName,
                     color = TgTheme.colors.accent,
                     fontSize = 13.sp,
-                    fontWeight = FontWeight.Medium,
+                    fontWeight = FontWeight.SemiBold,
                     maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
                 )
+                Spacer(Modifier.height(1.dp))
             }
             MessageBody(
                 message = message,
@@ -454,7 +510,7 @@ private fun MessageRow(
                 onDownload = onDownload,
             )
             Row(
-                modifier = Modifier.fillMaxWidth(),
+                modifier = Modifier.padding(top = 2.dp),
                 horizontalArrangement = Arrangement.End,
                 verticalAlignment = Alignment.CenterVertically,
             ) {
@@ -462,7 +518,7 @@ private fun MessageRow(
                     Icon(
                         Icons.Filled.Delete,
                         contentDescription = strings.deletedLabel,
-                        tint = TgTheme.colors.destructive,
+                        tint = if (outgoing) metadataColor else TgTheme.colors.destructive,
                         modifier = Modifier.size(12.dp),
                     )
                     Spacer(Modifier.width(3.dp))
@@ -470,27 +526,69 @@ private fun MessageRow(
                 if (message.isEdited) {
                     Text(
                         text = strings.edited,
-                        color = if (outgoing) TgTheme.colors.bubbleOutText.copy(alpha = 0.6f) else TgTheme.colors.textSecondary,
+                        color = metadataColor,
                         fontSize = 11.sp,
                         modifier = Modifier.padding(end = 4.dp),
                     )
                 }
                 Text(
                     text = TimeFormat.time(message.date),
-                    color = if (outgoing) TgTheme.colors.bubbleOutText.copy(alpha = 0.6f) else TgTheme.colors.textSecondary,
+                    color = metadataColor,
                     fontSize = 11.sp,
                 )
+                if (outgoing) {
+                    Spacer(Modifier.width(3.dp))
+                    Icon(
+                        Icons.Filled.DoneAll,
+                        contentDescription = null,
+                        tint = metadataColor,
+                        modifier = Modifier.size(14.dp),
+                    )
+                }
             }
         }
     }
 }
 
-private fun bubbleShape(outgoing: Boolean) = RoundedCornerShape(
-    topStart = 14.dp,
-    topEnd = 14.dp,
-    bottomStart = if (outgoing) 14.dp else 4.dp,
-    bottomEnd = if (outgoing) 4.dp else 14.dp,
-)
+/**
+ * Telegram bubble: fully rounded, with the corner next to the tail squared off
+ * and a small wedge that points at the message's own side.
+ */
+@Composable
+private fun bubbleShape(outgoing: Boolean, withTail: Boolean): Shape {
+    val density = LocalDensity.current
+    return remember(outgoing, withTail, density) {
+        val corner = with(density) { 17.dp.toPx() }
+        val small = with(density) { 6.dp.toPx() }
+        val tailWidth = with(density) { 8.dp.toPx() }
+        val tailHeight = with(density) { 12.dp.toPx() }
+        GenericShape { size, _ ->
+            val left = if (withTail && !outgoing) tailWidth else 0f
+            val right = if (withTail && outgoing) size.width - tailWidth else size.width
+            addRoundRect(
+                RoundRect(
+                    rect = Rect(left, 0f, right, size.height),
+                    topLeft = CornerRadius(corner),
+                    topRight = CornerRadius(corner),
+                    bottomRight = CornerRadius(if (outgoing) small else corner),
+                    bottomLeft = CornerRadius(if (outgoing) corner else small),
+                ),
+            )
+            if (withTail) {
+                if (outgoing) {
+                    moveTo(right - 1f, size.height - tailHeight)
+                    lineTo(size.width, size.height)
+                    lineTo(right - 1f, size.height)
+                } else {
+                    moveTo(left + 1f, size.height - tailHeight)
+                    lineTo(0f, size.height)
+                    lineTo(left + 1f, size.height)
+                }
+                close()
+            }
+        }
+    }
+}
 
 @Composable
 private fun MessageBody(
@@ -551,7 +649,11 @@ private fun MessageBody(
             }
             if (content.caption.isNotBlank()) {
                 Spacer(Modifier.height(4.dp))
-                Text(content.caption, fontSize = 15.sp)
+                Text(
+                    text = content.caption,
+                    color = if (message.isOutgoing) TgTheme.colors.bubbleOutText else TgTheme.colors.textPrimary,
+                    fontSize = 15.sp,
+                )
             }
         }
 
@@ -628,7 +730,11 @@ private fun MessageBody(
             }
             Text(
                 text = strings.allowedByShadowgram,
-                color = TgTheme.colors.accent,
+                color = if (message.isOutgoing) {
+                    TgTheme.colors.bubbleOutText.copy(alpha = 0.8f)
+                } else {
+                    TgTheme.colors.accent
+                },
                 fontSize = 11.sp,
             )
         }

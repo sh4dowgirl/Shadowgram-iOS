@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -114,7 +115,7 @@ fun ChatsScreen(
                     Text(
                         text = "Shadowgram",
                         color = TgTheme.colors.textPrimary,
-                        fontSize = 22.sp,
+                        fontSize = 24.sp,
                         fontWeight = FontWeight.Bold,
                     )
                     Text(
@@ -345,8 +346,8 @@ private fun ChatRow(
                     Text(
                         text = chat.title,
                         color = TgTheme.colors.textPrimary,
-                        fontSize = 16.sp,
-                        fontWeight = FontWeight.Medium,
+                        fontSize = 17.sp,
+                        fontWeight = if (chat.unreadCount > 0) FontWeight.SemiBold else FontWeight.Medium,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
                         modifier = Modifier.weight(1f, fill = false),
@@ -372,8 +373,12 @@ private fun ChatRow(
                     Spacer(Modifier.weight(1f))
                     Text(
                         text = TimeFormat.chatTime(chat.lastMessageDate),
-                        color = if (isTyping) TgTheme.colors.accent else TgTheme.colors.textSecondary,
-                        fontSize = 12.sp,
+                        color = when {
+                            isTyping -> TgTheme.colors.accent
+                            chat.unreadCount > 0 -> TgTheme.colors.accent
+                            else -> TgTheme.colors.textSecondary
+                        },
+                        fontSize = 13.sp,
                     )
                 }
                 Spacer(Modifier.height(2.dp))
@@ -381,7 +386,7 @@ private fun ChatRow(
                     Text(
                         text = subtitle,
                         color = if (isTyping) TgTheme.colors.accent else TgTheme.colors.textSecondary,
-                        fontSize = 14.sp,
+                        fontSize = 15.sp,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
                         modifier = Modifier.weight(1f),
@@ -390,15 +395,17 @@ private fun ChatRow(
                         Spacer(Modifier.width(6.dp))
                         Box(
                             Modifier
+                                .heightIn(min = 20.dp)
                                 .clip(CircleShape)
                                 .background(if (chat.isMuted) TgTheme.colors.mutedBadge else TgTheme.colors.badge)
-                                .padding(horizontal = 6.dp, vertical = 2.dp),
+                                .padding(horizontal = 7.dp, vertical = 2.dp),
+                            contentAlignment = Alignment.Center,
                         ) {
                             Text(
                                 text = chat.unreadCount.toString(),
                                 color = Color.White,
                                 fontSize = 12.sp,
-                                fontWeight = FontWeight.Medium,
+                                fontWeight = FontWeight.SemiBold,
                             )
                         }
                     } else if (chat.isMarkedAsUnread) {

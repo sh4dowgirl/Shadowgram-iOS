@@ -33,6 +33,11 @@ data class TgColors(
     val online: Color,
     val selected: Color,
     val pinnedBackground: Color,
+    /** Chat wallpaper: a soft vertical gradient, like Telegram's default one. */
+    val wallpaperTop: Color,
+    val wallpaperBottom: Color,
+    /** Shadow under a chat bubble. */
+    val bubbleShadow: Color,
 )
 
 val LightTgColors = TgColors(
@@ -45,14 +50,17 @@ val LightTgColors = TgColors(
     textSecondary = Color(0xFF8E8E93),
     divider = Color(0xFFE4E4E8),
     bubbleIn = Color(0xFFFFFFFF),
-    bubbleOut = Color(0xFFEFFDDE),
-    bubbleOutText = Color(0xFF000000),
+    bubbleOut = Color(0xFF3C8FE8),
+    bubbleOutText = Color(0xFFFFFFFF),
     badge = Color(0xFF3390EC),
     mutedBadge = Color(0xFF8E8E93),
     destructive = Color(0xFFFF3B30),
     online = Color(0xFF34C759),
     selected = Color(0xFFD9EDFF),
     pinnedBackground = Color(0xFFF7F7FA),
+    wallpaperTop = Color(0xFFB8D6EC),
+    wallpaperBottom = Color(0xFFE7F1F9),
+    bubbleShadow = Color(0x1F000000),
 )
 
 val DarkTgColors = TgColors(
@@ -73,6 +81,9 @@ val DarkTgColors = TgColors(
     online = Color(0xFF30D158),
     selected = Color(0xFF2B5278),
     pinnedBackground = Color(0xFF1A2530),
+    wallpaperTop = Color(0xFF0A1620),
+    wallpaperBottom = Color(0xFF1B2C3C),
+    bubbleShadow = Color(0x33000000),
 )
 
 val LocalTgColors = staticCompositionLocalOf { LightTgColors }

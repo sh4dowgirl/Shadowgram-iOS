@@ -30,8 +30,8 @@ android {
         applicationId = "com.draniktt.shadowgram"
         minSdk = 24
         targetSdk = 35
-        versionCode = 3
-        versionName = "1.0.2"
+        versionCode = 4
+        versionName = "1.0.3"
 
         buildConfigField("String", "TD_API_ID", "\"$tdApiId\"")
         buildConfigField("String", "TD_API_HASH", "\"$tdApiHash\"")
