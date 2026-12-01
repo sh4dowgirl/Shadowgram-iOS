@@ -34,6 +34,12 @@ case "$(uname -s)" in
 esac
 CPU_COUNT="$(nproc 2>/dev/null || sysctl -n hw.ncpu 2>/dev/null || echo 4)"
 
+# Both OpenSSL and the NDK's toolchain file look these up in the environment,
+# and OpenSSL's generated Makefile calls the clang wrappers by bare name.
+export ANDROID_NDK_ROOT="$NDK"
+export ANDROID_NDK_HOME="$NDK"
+export PATH="$NDK/toolchains/llvm/prebuilt/$HOST_TAG/bin:$PATH"
+
 if [[ $# -gt 0 ]]; then
   ABIS=("$@")
 else
@@ -89,8 +95,7 @@ build_openssl() {
 
   (
     cd "$build_dir"
-    ANDROID_NDK_ROOT="$NDK" PATH="$NDK/toolchains/llvm/prebuilt/$HOST_TAG/bin:$PATH" \
-      "$WORK_DIR/openssl/Configure" "$target" \
+    "$WORK_DIR/openssl/Configure" "$target" \
         -D__ANDROID_API__=24 \
         no-shared no-tests no-ui-console \
         --prefix="$ssl_dir" --openssldir="$ssl_dir/ssl"
