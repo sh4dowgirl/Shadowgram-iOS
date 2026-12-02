@@ -22,7 +22,7 @@ public struct ShadowgramGroupsFolderMembership: Equatable {
     }
 
     public var predicate: ChatListFilterPredicate {
-        return ChatListFilterPredicate(includePeerIds: Set(), excludePeerIds: Set(), pinnedPeerIds: [], messageTagSummary: nil, includeAdditionalPeerGroupIds: [], include: { peer, _, _, _, _ in
+        return ChatListFilterPredicate(includePeerIds: Set(), excludePeerIds: Set(), pinnedPeerIds: [], messageCounterKind: nil, includeAdditionalPeerGroupIds: [], include: { peer, _, _, _, _ in
             return self.contains(peer)
         })
     }
@@ -43,7 +43,7 @@ private func shadowgramIsSupergroup(_ peer: Peer) -> Bool {
 private func shadowgramGroupsFolderMembershipSignal(account: Account) -> Signal<ShadowgramGroupsFolderMembership?, NoError> {
     let engine = TelegramEngine(account: account)
 
-    let supergroupsPredicate = ChatListFilterPredicate(includePeerIds: Set(), excludePeerIds: Set(), pinnedPeerIds: [], messageTagSummary: nil, includeAdditionalPeerGroupIds: [], include: { peer, _, _, _, _ in
+    let supergroupsPredicate = ChatListFilterPredicate(includePeerIds: Set(), excludePeerIds: Set(), pinnedPeerIds: [], messageCounterKind: nil, includeAdditionalPeerGroupIds: [], include: { peer, _, _, _, _ in
         return shadowgramIsSupergroup(peer)
     })
 

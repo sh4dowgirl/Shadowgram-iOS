@@ -13,3 +13,4 @@ telegram_enable_siri = True
 telegram_enable_icloud = True
 telegram_enable_watch = True
 telegram_enable_communication_notifications = True
+telegram_has_widget_runtime_extension = False
